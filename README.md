@@ -7,7 +7,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Code](https://img.shields.io/badge/Code-Python_3.9%2B-3776ab)
 ![Data](https://img.shields.io/badge/Data-Frictionless_package-orange)
-![Journal](https://img.shields.io/badge/Journal-MDPI_AgriEngineering-green)
+![Journal](https://img.shields.io/badge/Journal-Coming_Soon!-green)
 ![Status](https://img.shields.io/badge/Status-In_preparation-yellow)
 
 Database behind the review *Artificial Intelligence Applications and Opportunities Across the Diverse Agricultural Systems of ASEAN* (in preparation). It lists peer-reviewed studies (2019–2026) of AI and enabling technologies in agriculture in the ten ASEAN states and Timor-Leste, with the search logs and screening trail.
@@ -123,7 +123,7 @@ The excluded file holds `Record ID`, `Year`, `Title`, `Country (as recorded)`, `
 ## Team
 
 - **Worasit Sangjan** (corresponding author), database design, screening, classification and analysis
-- **Sirapoom Peanusaha**
+- **Sirapoom Peanusaha** database design and screening
 - **Kittiphum Pawikhum**
 - **Ittipon Khuimphukhieo**
 
