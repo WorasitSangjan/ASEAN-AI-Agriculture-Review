@@ -2,7 +2,13 @@
 
 ### Screened literature database and search strategy
 
+![Studies](https://img.shields.io/badge/Included_studies-1%2C015-2a7f62)
+![Period](https://img.shields.io/badge/Period-2019%E2%80%932026-blue)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+![Code](https://img.shields.io/badge/Code-Python_3.9%2B-3776ab)
+![Data](https://img.shields.io/badge/Data-Frictionless_package-orange)
+![Journal](https://img.shields.io/badge/Journal-MDPI_AgriEngineering-green)
+![Status](https://img.shields.io/badge/Status-In_preparation-yellow)
 
 Database behind the review *Artificial Intelligence Applications and Opportunities Across the Diverse Agricultural Systems of ASEAN* (in preparation). It lists peer-reviewed studies (2019–2026) of AI and enabling technologies in agriculture in the ten ASEAN states and Timor-Leste, with the search logs and screening trail.
 
@@ -42,9 +48,32 @@ A study can belong to more than one domain, so domain counts add to more than 1,
 
 Each included study records where it was found in `Found via`.
 
-**Screening and audit.** All records were screened by title and abstract. On 23 Nov 2026 every included record was checked against OpenAlex/Crossref (DOI or exact title) and the WoS/CAB exports; 100 records were removed and 66 DOIs added or corrected. On 29 Nov 2026 a scope review moved 9 food-authentication studies to the excluded file and kept 23 land-use/environment and adoption studies, tagged in `Scope check`. Later checks removed 6 abstract-only entries whose citations could not be traced and 1 study whose sites are in India. Excluded records are in their own file with a standardised `Exclusion category`.
+**Screening and audit**
 
-**Verification.** All 1,015 records are verified: a registered DOI, a Web of Science or CAB Abstracts record, or (for a few conference papers and regional journals not yet indexed in Crossref/OpenAlex) the full text itself. Six entries that could not be traced to any publication were moved to the excluded file.
+- All records were screened by title and abstract.
+- 23 Nov 2026: every included record was checked against OpenAlex/Crossref (DOI or exact title) and the WoS/CAB exports; 100 records were removed and 66 DOIs added or corrected.
+- 29 Nov 2026: a scope review moved 9 food-authentication studies to the excluded file and kept 23 land-use/environment and adoption studies, tagged in `Scope check`.
+- Later checks removed 6 abstract-only entries whose citations could not be traced and 1 study whose sites are in India.
+- Excluded records are in their own file with a standardised `Exclusion category`.
+
+**Verification**
+
+- All 1,015 records are verified by a registered DOI, a Web of Science or CAB Abstracts record, or (for a few conference papers and regional journals not yet indexed) the full text itself.
+- Journals were not checked for predatory status.
+
+## How papers were classified
+
+Workflow, in order:
+
+1. **Search.** Queries run in Web of Science, CAB Abstracts, IEEE Xplore, OpenAlex and Google Scholar Labs (see `search-strategy/`).
+2. **Screen.** Records were screened by title and abstract against the inclusion criteria.
+3. **Classify from the abstract.** The code in [`classification/`](classification/) assigns the classification columns from title and abstract:
+   - keyword rules (`tagger.py`) set task, platform, method, study type, scale, crop and the evidence columns;
+   - pattern extraction (`extract.py`) pulls models, sensors, hardware, locations, metrics and data size.
+4. **Download and read.** Full texts were downloaded, and language-model helpers read each PDF (instructions in `classification/prompts/`) to fill the `(full text)` columns. Domain labels were assigned from title and abstract by the same kind of helper. 25 papers could not be obtained and keep abstract-only records.
+5. **Check.** Rule outputs were corrected by hand; `Main task` was about 87% correct on a 45-record test.
+
+PDFs are not shared because of publisher copyright.
 
 ## Files
 
@@ -59,6 +88,7 @@ Each included study records where it was found in `Found via`.
 | `database/datapackage.json` | Frictionless schema for every file and column |
 | `figures/` | Figures used in this README |
 | `search-strategy/` | Search strings, screening criteria, WoS/Scopus queries |
+| `classification/` | Keyword rules, extraction code and helper instructions used to classify the papers |
 | `tools/` | Script that regenerates the data package |
 
 CSV files are the master; regenerate the other formats from them. Validate with `frictionless validate database/datapackage.json`.
@@ -89,6 +119,13 @@ The excluded file holds `Record ID`, `Year`, `Title`, `Country (as recorded)`, `
 - **"Verified"** means the DOI is registered and title, year and journal match Crossref/OpenAlex. Publisher pages were not opened and journals were not checked for predatory status.
 - `Primary domain` and `All domains` were assigned by a language-model helper from the title and abstract (7 labels; `Primary domain` takes the first label by a fixed priority). They overlap with `Main task`; use `Main task` for application analyses.
 - Some excluded records are still cited in the manuscript as context (`Cited in manuscript` = Yes).
+
+## Team
+
+- **Worasit Sangjan** (corresponding author), database design, screening, classification and analysis
+- **Sirapoom Peanusaha**
+- **Kittiphum Pawikhum**
+- **Ittipon Khuimphukhieo**
 
 ## Cite and license
 
