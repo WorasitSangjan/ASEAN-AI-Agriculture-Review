@@ -1,0 +1,720 @@
+{
+  "name": "asean-ai-agriculture-literature",
+  "title": "ASEAN AI-in-Agriculture Literature Database",
+  "description": "Studies on artificial intelligence and enabling digital technologies (remote sensing, proximal/IoT sensing, robotics, ML/DL) in agriculture across ASEAN, 2019-2026, with search logs and screening decisions. Supports the review 'Artificial Intelligence Applications and Opportunities Across the Diverse Agricultural Systems of ASEAN'.",
+  "version": "2026-11-23",
+  "homepage": "https://github.com/WorasitSangjan/ASEAN-AI-Agriculture-Review",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Worasit Sangjan",
+      "role": "author"
+    },
+    {
+      "title": "Sirapoom Peanusaha",
+      "role": "contributor"
+    },
+    {
+      "title": "Kittiphum Pawikhum",
+      "role": "contributor"
+    },
+    {
+      "title": "Ittipon Khuimphukhieo",
+      "role": "contributor"
+    }
+  ],
+  "keywords": [
+    "digital agriculture",
+    "precision agriculture",
+    "Southeast Asia",
+    "ASEAN",
+    "remote sensing",
+    "proximal sensing",
+    "Internet of Things",
+    "agricultural robotics",
+    "machine learning"
+  ],
+  "resources": [
+    {
+      "name": "included",
+      "path": "SEA_AI_database.csv",
+      "profile": "tabular-data-resource",
+      "title": "Included studies (ASEAN, agriculture, digital/AI technology, 2019-2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Record ID",
+            "type": "string",
+            "description": "Stable identifier (AAI-#### included, CAN-#### candidates, EXC-#### excluded)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Citation key",
+            "type": "string",
+            "description": "BibTeX key, matches SEA_AI_database.bib"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Citation (APA 7)",
+            "type": "string",
+            "description": "Formal reference, APA 7th edition"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Authors",
+            "type": "string",
+            "description": "Full author list separated by '; '"
+          },
+          {
+            "name": "Journal / source",
+            "type": "string",
+            "description": "Journal, proceedings or book title"
+          },
+          {
+            "name": "Volume",
+            "type": "string",
+            "description": "Volume"
+          },
+          {
+            "name": "Issue",
+            "type": "string",
+            "description": "Issue"
+          },
+          {
+            "name": "Pages",
+            "type": "string",
+            "description": "Page range or article number"
+          },
+          {
+            "name": "Publication type",
+            "type": "string",
+            "description": "article, review, conference-paper, data-paper, book-chapter, ..."
+          },
+          {
+            "name": "DOI / link",
+            "type": "string",
+            "description": "DOI URL, or CAB Abstracts / Web of Science record URL where no DOI exists"
+          },
+          {
+            "name": "WoS accession",
+            "type": "string",
+            "description": "Web of Science UT number"
+          },
+          {
+            "name": "Citation status",
+            "type": "string",
+            "description": "How the record was verified (Verified - ...)"
+          },
+          {
+            "name": "Scope check",
+            "type": "string",
+            "description": "'In scope', 'In scope - ... (reviewed)' for borderline studies kept after review"
+          },
+          {
+            "name": "Found via",
+            "type": "string",
+            "description": "Search source"
+          },
+          {
+            "name": "Country",
+            "type": "string",
+            "description": "ASEAN country/countries of study ('; '-separated) or 'Southeast Asia (regional)'"
+          },
+          {
+            "name": "Sub-national location",
+            "type": "string",
+            "description": "Province, region or island named in title/abstract ('; '-separated); blank if none named"
+          },
+          {
+            "name": "Crop / commodity",
+            "type": "string",
+            "description": "Crop or commodity studied (keyword-based, hand-checked)"
+          },
+          {
+            "name": "Study type",
+            "type": "string",
+            "description": "Kind of study (technical development, applied analysis, review, adoption study, dataset)",
+            "constraints": {
+              "enum": [
+                "Technical development (method, system or prototype)",
+                "Applied analysis / case study",
+                "Review / synthesis",
+                "Adoption, policy & socio-economic study",
+                "Dataset / data paper"
+              ]
+            }
+          },
+          {
+            "name": "Main task",
+            "type": "string",
+            "description": "Main agricultural task addressed (one value)"
+          },
+          {
+            "name": "Primary domain",
+            "type": "string",
+            "description": "Single main technology domain",
+            "constraints": {
+              "enum": [
+                "Remote sensing",
+                "ML / DL",
+                "IoT / proximal sensing",
+                "Robotics / automation",
+                "Phenotyping",
+                "Adoption / enabling conditions",
+                "Other digital agriculture"
+              ]
+            }
+          },
+          {
+            "name": "All domains",
+            "type": "string",
+            "description": "All technology domains that apply ('; '-separated)"
+          },
+          {
+            "name": "Platform / sensor",
+            "type": "string",
+            "description": "Data platform(s) or sensor(s) named in title/abstract ('; '-separated); 'Not stated' if none found"
+          },
+          {
+            "name": "Sensors / data sources",
+            "type": "string",
+            "description": "Satellites, UAV sensors, spectrometers, IoT sensors, surveys etc. named in title/abstract ('; '-separated)"
+          },
+          {
+            "name": "Method",
+            "type": "string",
+            "description": "Analytical method(s) named in title/abstract ('; '-separated); 'Uses AI/ML' is Yes when this lists machine or deep learning"
+          },
+          {
+            "name": "Uses AI/ML",
+            "type": "string",
+            "description": "Yes if Method lists machine learning or deep learning (keyword-based)",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "No"
+              ]
+            }
+          },
+          {
+            "name": "AI models / algorithms",
+            "type": "string",
+            "description": "Specific AI/ML models or algorithms named in title/abstract ('; '-separated); 'not named in abstract' fallback when the abstract says only machine/deep learning"
+          },
+          {
+            "name": "Hardware / software platform",
+            "type": "string",
+            "description": "Computing hardware or software platform named in title/abstract (Raspberry Pi, Arduino, Android app, web dashboard, ...)"
+          },
+          {
+            "name": "Deployment form",
+            "type": "string",
+            "description": "Form in which the work was delivered, from abstract wording (mobile app, web app, edge/embedded, prototype, field-tested, lab/benchmark, review, dataset)"
+          },
+          {
+            "name": "Scale",
+            "type": "string",
+            "description": "Spatial scale of the study as stated in title/abstract",
+            "constraints": {
+              "enum": [
+                "Field / farm / lab",
+                "Local (district / province / basin)",
+                "National",
+                "Regional / multi-country",
+                "Not stated"
+              ]
+            }
+          },
+          {
+            "name": "Evidence base",
+            "type": "string",
+            "description": "Type of data evidence stated in the abstract"
+          },
+          {
+            "name": "Multi-season data",
+            "type": "string",
+            "description": "Yes if the abstract states more than one season or year of data; otherwise 'Not stated'",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "Not stated"
+              ]
+            }
+          },
+          {
+            "name": "Multi-site data",
+            "type": "string",
+            "description": "Yes if the abstract states more than one site, region or country; otherwise 'Not stated'",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "Not stated"
+              ]
+            }
+          },
+          {
+            "name": "Farm context",
+            "type": "string",
+            "description": "Smallholder, large-scale or research setting if stated in title/abstract"
+          },
+          {
+            "name": "Cost aspect",
+            "type": "string",
+            "description": "Low-cost/open-source emphasis or economic analysis, if stated in title/abstract"
+          },
+          {
+            "name": "Open data / code",
+            "type": "string",
+            "description": "Yes if the abstract states data or code are released; otherwise 'Not stated'",
+            "constraints": {
+              "enum": [
+                "Yes",
+                "Not stated"
+              ]
+            }
+          },
+          {
+            "name": "Data size",
+            "type": "string",
+            "description": "Sample or data size quoted in the abstract (images, plots, farms, respondents, years, ...)"
+          },
+          {
+            "name": "Reported performance",
+            "type": "string",
+            "description": "Up to four performance figures quoted in the abstract (accuracy, F1, R2, RMSE, ...)"
+          },
+          {
+            "name": "Study aim (from abstract)",
+            "type": "string",
+            "description": "Sentence from the abstract stating what the study set out to do (extracted, not rewritten)"
+          },
+          {
+            "name": "Key result (from abstract)",
+            "type": "string",
+            "description": "Sentence from the abstract reporting the main result (extracted, not rewritten); blank if none found"
+          },
+          {
+            "name": "Detail source",
+            "type": "string",
+            "description": "Full text = the (full text) columns were read from the open-access full text; Abstract only = those columns are blank"
+          },
+          {
+            "name": "Study site (full text)",
+            "type": "string",
+            "description": "Study location and data years, from the full text"
+          },
+          {
+            "name": "Data / sensor detail (full text)",
+            "type": "string",
+            "description": "Exact sensors, satellites, UAV model, resolution, hardware, from the full text"
+          },
+          {
+            "name": "Data size (full text)",
+            "type": "string",
+            "description": "Samples, images, plots, farms or years, from the full text"
+          },
+          {
+            "name": "AI method detail (full text)",
+            "type": "string",
+            "description": "Exact models, versions, key settings, software; 'Not AI: ...' when no machine learning was used"
+          },
+          {
+            "name": "Validation design (full text)",
+            "type": "string",
+            "description": "Train/test split, cross-validation, independent field test, ground-truth source"
+          },
+          {
+            "name": "Main results (full text)",
+            "type": "string",
+            "description": "Headline results with numbers"
+          },
+          {
+            "name": "Baseline compared (full text)",
+            "type": "string",
+            "description": "What the method was compared against"
+          },
+          {
+            "name": "Deployment (full text)",
+            "type": "string",
+            "description": "Prototype, app, field-tested or operational, if stated"
+          },
+          {
+            "name": "Cost information (full text)",
+            "type": "string",
+            "description": "Cost or low-cost claims with numbers, if stated"
+          },
+          {
+            "name": "Limitations stated (full text)",
+            "type": "string",
+            "description": "Limitations the authors state"
+          },
+          {
+            "name": "Code / data link (full text)",
+            "type": "string",
+            "description": "Code or data repository link, if given"
+          },
+          {
+            "name": "Farmer involvement (full text)",
+            "type": "string",
+            "description": "Farmer survey, co-design or none, if stated"
+          },
+          {
+            "name": "Extraction note (full text)",
+            "type": "string",
+            "description": "Problems the reader found: text cut off, abstract and table disagree, unit errors"
+          },
+          {
+            "name": "Notes",
+            "type": "string",
+            "description": "Location confirmation, title/year corrections"
+          },
+          {
+            "name": "Abstract",
+            "type": "string",
+            "description": "Abstract where available"
+          }
+        ],
+        "primaryKey": "Record ID"
+      }
+    },
+    {
+      "name": "candidates",
+      "path": "SEA_AI_candidates.csv",
+      "profile": "tabular-data-resource",
+      "title": "Studies found but not yet verified",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Record ID",
+            "type": "string",
+            "description": "Stable identifier (AAI-#### included, CAN-#### candidates, EXC-#### excluded)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Found via",
+            "type": "string",
+            "description": "Search source"
+          },
+          {
+            "name": "Crop / commodity",
+            "type": "string",
+            "description": "Crop or commodity studied (keyword-based, hand-checked)"
+          },
+          {
+            "name": "Check needed",
+            "type": "string",
+            "description": "What must be confirmed before inclusion"
+          },
+          {
+            "name": "Search detail",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "Record ID"
+      }
+    },
+    {
+      "name": "excluded",
+      "path": "SEA_AI_excluded_records.csv",
+      "profile": "tabular-data-resource",
+      "title": "Screened records outside scope, with reasons",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Record ID",
+            "type": "string",
+            "description": "Stable identifier (AAI-#### included, CAN-#### candidates, EXC-#### excluded)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Country (as recorded)",
+            "type": "string",
+            "description": "Country as recorded at screening"
+          },
+          {
+            "name": "Exclusion category",
+            "type": "string",
+            "description": "Standardised reason group (Citation could not be verified, Not agriculture, Not ASEAN, Off-scope at title screening, No digital / AI component, Duplicate, Food authentication / lab chemometrics, Drone spraying, Published before 2019)"
+          },
+          {
+            "name": "Exclusion reason",
+            "type": "string",
+            "description": "Detailed reason the record was excluded"
+          },
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Cited in manuscript",
+            "type": "string"
+          },
+          {
+            "name": "Found via",
+            "type": "string",
+            "description": "Search source"
+          }
+        ],
+        "primaryKey": "Record ID"
+      }
+    },
+    {
+      "name": "log-scholar-labs",
+      "path": "search_logs/SEA_AI_scholar_labs_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "Google Scholar Labs search log",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Scholar_Labs_question",
+            "type": "string"
+          },
+          {
+            "name": "Article Title",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Source_hint",
+            "type": "string"
+          },
+          {
+            "name": "URL",
+            "type": "string"
+          },
+          {
+            "name": "DOI Link",
+            "type": "string"
+          },
+          {
+            "name": "Match_status",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          }
+        ]
+      }
+    },
+    {
+      "name": "log-cab-abstracts",
+      "path": "search_logs/SEA_AI_cab_abstracts_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "CAB Abstracts search log (Nov 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "CABI record",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Authors",
+            "type": "string",
+            "description": "Full author list separated by '; '"
+          },
+          {
+            "name": "Type",
+            "type": "string"
+          },
+          {
+            "name": "Source",
+            "type": "string"
+          },
+          {
+            "name": "Abstract preview",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          },
+          {
+            "name": "Link",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "log-wos",
+      "path": "search_logs/SEA_AI_wos_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "Web of Science Core Collection search log (Nov 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "WoS ID",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Authors",
+            "type": "string",
+            "description": "Full author list separated by '; '"
+          },
+          {
+            "name": "Journal",
+            "type": "string"
+          },
+          {
+            "name": "Type",
+            "type": "string"
+          },
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Match",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          }
+        ]
+      }
+    },
+    {
+      "name": "log-ieee",
+      "path": "search_logs/SEA_AI_ieee_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "IEEE Xplore search log (Nov 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Authors",
+            "type": "string",
+            "description": "Full author list separated by '; '"
+          },
+          {
+            "name": "Journal",
+            "type": "string"
+          },
+          {
+            "name": "IEEE query",
+            "type": "string"
+          },
+          {
+            "name": "Match",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          }
+        ]
+      }
+    }
+  ]
+}

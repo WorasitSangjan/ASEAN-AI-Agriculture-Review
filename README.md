@@ -1,105 +1,97 @@
-# Affordable AI for Agriculture in Southeast Asia
-### Screened Literature Database and Search Strategy
+# Artificial Intelligence in ASEAN Agriculture
+
+### Screened literature database and search strategy
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Associated paper:** *(Under soon)*
+Database behind the review *Artificial Intelligence Applications and Opportunities Across the Diverse Agricultural Systems of ASEAN* (in preparation). It lists peer-reviewed studies (2019–2026) of AI and enabling technologies in agriculture in the ten ASEAN states and Timor-Leste, with the search logs and screening trail.
 
----
+![Overview of the included studies: country shares, ASEAN map, studies per year, study type and spatial scale](figures/overview.png)
 
-## About this repository
+*Included studies by country (a, b), publication year (c), study type (d) and spatial scale (e). Teal = uses AI/ML, amber = does not. A multi-country study counts once per country.*
 
-This repository contains the screened literature database and Boolean search strategy underlying the systematic review paper above. The database documents peer-reviewed studies on AI, remote sensing, IoT, robotics, and digital technology adoption in Southeast Asian (SEA) agriculture published between 2015 and 2026.
+## At a glance
 
-The database was compiled from Web of Science Core Collection and Scopus exports, supplemented by targeted hand-searches to fill thematic gaps (IoT, adoption studies, AI models). All entries were screened by title and abstract for agricultural relevance and geographic scope, then tagged by technology domain, SEA relevance status, and manuscript section.
-
-**Key statistics:**
-- **502** total screened entries
-- **428** studies with SEA or SEA_CORE status (conducted in or directly about Southeast Asia)
-- **171** papers cited in the associated manuscript
-- **95%** of entries have a verified DOI link
-- Coverage: Indonesia, Vietnam, Thailand, Malaysia, Philippines, Myanmar, Cambodia, Laos, Singapore, Brunei + global background references
-
----
-
-## Repository contents
-
-| File | Description |
+| | |
 |---|---|
-| `database/SEA_AI_database.csv` | Primary screened literature database — 502 entries, 14 columns. DOI links verified May 2026. |
-| `database/SEA_AI_database_enhanced.xlsx` | Full Excel version with additional sheets (`raw data`, `title&tool`). Mirrors all DOI and title corrections in the CSV. |
-| `search-strategy/search_strategy.md` | Complete WoS/Scopus Boolean search strings (Sets A–E) used to build the database, with estimated yields and execution guidance. |
+| **Included studies** | **1,015** (500 use AI/ML) |
+| Full text read / abstract only | 990 / 25 |
+| Countries | Indonesia 294 · Thailand 205 · Malaysia 181 · Vietnam 175 · Philippines 72 · Myanmar 22 · Cambodia 14 · Laos 12 · Singapore 6 · Brunei 5 · Timor-Leste 2 · region-wide 74 |
+| Main domains | Remote sensing 509 · ML/DL 477 · IoT / proximal sensing 191 · Adoption 91 · Robotics 68 · Phenotyping 20 · Other 43 |
+| Excluded (with reasons) | 433 |
+| Candidates still to verify | 1,237 |
 
----
+A study can belong to more than one domain, so domain counts add to more than 1,015.
 
-## Database columns
+## Scope and method
 
-| Column | Description |
+**Included:** a study done in, or directly about, an ASEAN state or Timor-Leste that addresses crop, horticulture, plantation, livestock or aquaculture production and uses or studies remote sensing, proximal sensing/IoT, robotics, machine/deep learning, or their adoption. Drone spraying and postharvest food-authentication chemometrics are excluded.
+
+**Sources** (queries in `search-strategy/`):
+
+| Source | Date | Notes |
+|---|---|---|
+| Web of Science and Scopus exports, hand-search | to May 2026 | Scopus re-run pending |
+| OpenAlex | Nov 2026 | Two searches: ASEAN-affiliated authors, and 2019–2026 articles and reviews with an ASEAN location in the title |
+| Web of Science Core Collection | 22 Nov 2026 | 3,386 records |
+| CAB Abstracts | 22 Nov 2026 | 2,431 records |
+| IEEE Xplore | 22 Nov 2026 | 785 records, run as four split searches |
+| Google Scholar Labs | Nov 2026 | Nine research questions, 217 results |
+| Citation chasing | Nov 2026 | Forward citations of included studies |
+| Downloaded papers | Nov 2026 | 11 relevant papers found among PDFs downloaded for reading |
+
+Each included study records where it was found in `Found via`.
+
+**Screening and audit.** All records were screened by title and abstract. On 23 Nov 2026 every included record was checked against OpenAlex/Crossref (DOI or exact title) and the WoS/CAB exports; 100 records were removed and 66 DOIs added or corrected. On 29 Nov 2026 a scope review moved 9 food-authentication studies to the excluded file and kept 23 land-use/environment and adoption studies, tagged in `Scope check`. Later checks removed 6 abstract-only entries whose citations could not be traced and 1 study whose sites are in India. Excluded records are in their own file with a standardised `Exclusion category`.
+
+**Verification.** All 1,015 records are verified: a registered DOI, a Web of Science or CAB Abstracts record, or (for a few conference papers and regional journals not yet indexed in Crossref/OpenAlex) the full text itself. Six entries that could not be traced to any publication were moved to the excluded file.
+
+## Files
+
+| File | Use |
 |---|---|
-| `Full author list` | All authors as listed in the original publication |
-| `First Author(s) & Year` | Short citation key used throughout the manuscript (e.g., "Smith et al., 2023") |
-| `Article Title` | Full article title |
-| `Application/Technology` | Primary technology category (Remote Sensing, IoT, Robotics, AI Models, etc.) |
-| `Tech Used` | Specific tools, platforms, or methods used (e.g., Sentinel-2, Arduino, YOLOv8) |
-| `Drone type` | UAV/drone platform if applicable |
-| `is_ag` | Is this an agricultural application? (Yes / No) |
-| `DOI Link` | Full DOI URL |
-| `Abstract` | Article abstract |
-| `Country(ies)` | Country or countries of study |
-| `Tools` | Software or hardware tools mentioned in the paper |
-| `SEA_status` | Relevance classification (see table below) |
-| `Section_relevance` | Which manuscript section(s) this paper supports |
-| `In_manuscript` | Whether this paper is cited in the associated manuscript (Yes / No / blank) |
+| `database/SEA_AI_database_enhanced.xlsx` | **Start here.** Browsable workbook: Summary (live counts), Included, Candidates, Excluded, search logs |
+| `database/SEA_AI_database.csv` | Included studies, UTF-8 **master copy** |
+| `database/SEA_AI_database.ris` / `.bib` | Reference-manager import (BibTeX key = `Citation key`) |
+| `database/SEA_AI_candidates.csv` | Studies still to verify |
+| `database/SEA_AI_excluded_records.csv` | Excluded records with category and reason |
+| `database/search_logs/` | Full result lists from IEEE, Web of Science, CAB Abstracts and Scholar Labs with screening decisions |
+| `database/datapackage.json` | Frictionless schema for every file and column |
+| `figures/` | Figures used in this README |
+| `search-strategy/` | Search strings, screening criteria, WoS/Scopus queries |
+| `tools/` | Script that regenerates the data package |
 
----
+CSV files are the master; regenerate the other formats from them. Validate with `frictionless validate database/datapackage.json`.
 
-## SEA_status values
+## Columns of the included table
 
-| Value | Meaning |
+Columns run in this order. Multi-value fields use `; `. Classification columns are never blank (`Not stated` where the abstract is silent). In the free-text columns an empty cell means missing: for `Full text` papers the paper does not report it, and for `Abstract only` papers the paper was not read (filter on `Detail source` to separate the two).
+
+| Group | Columns |
 |---|---|
-| `SEA` | Study conducted in or directly about Southeast Asia |
-| `SEA_CORE` | Foundational SEA paper cited across multiple sections |
-| `Background (keep)` | Non-SEA paper retained for methodological or global context |
-| `GLOBAL_BG` | Global or non-SEA paper used as broad background |
-| `Borderline-SEA → reclassify as SEA` | Paper flagged for reclassification |
-| `Non-SEA → review for removal` | Non-SEA paper flagged for possible removal |
+| **Identity** | `Record ID` (stable; gaps are removed records), `Citation key`, `Year` |
+| **Reference** | `Citation (APA 7)`, `Title`, `Authors`, `Journal / source`, `Volume`, `Issue`, `Pages`, `Publication type`, `DOI / link`, `WoS accession` |
+| **Quality control** | `Citation status`, `Scope check` (`In scope`, or `In scope - … (reviewed)` for borderline studies kept after review), `Found via` |
+| **Study context** | `Country`, `Sub-national location`, `Crop / commodity`, `Study type`, `Main task` (15 tasks) |
+| **Technology** (from title/abstract) | `Primary domain`, `All domains`, `Platform / sensor`, `Sensors / data sources`, `Method`, `Uses AI/ML`, `AI models / algorithms`, `Hardware / software platform`, `Deployment form` |
+| **Design and evidence** (from abstract) | `Scale`, `Evidence base`, `Multi-season data`, `Multi-site data`, `Farm context`, `Cost aspect`, `Open data / code`, `Data size`, `Reported performance` |
+| **Abstract text** | `Study aim (from abstract)`, `Key result (from abstract)` (sentences extracted, not rewritten) |
+| **Full-text extraction** | `Detail source` (`Full text` or `Abstract only`), then `Study site`, `Data / sensor detail`, `Data size`, `AI method detail`, `Validation design`, `Main results`, `Baseline compared`, `Deployment`, `Cost information`, `Limitations stated`, `Code / data link`, `Farmer involvement`, `Extraction note` (each with the suffix `(full text)`) |
+| **Provenance** | `Notes`, `Abstract` |
 
----
+The excluded file holds `Record ID`, `Year`, `Title`, `Country (as recorded)`, `Exclusion category`, `Exclusion reason`, `DOI`, `Cited in manuscript` and `Source`. Full column descriptions are in `datapackage.json`.
 
-## Section_relevance labels
+## Limitations
 
-Papers are tagged to one or more of the following manuscript sections:
+- **Keyword classification.** Country, crop, study type, main task, platform, method, `Uses AI/ML`, scale and the evidence columns come from keyword rules on the title and abstract with manual checks. `Main task` was about 87% correct on a 45-record test. Treat counts as approximate.
+- **"Not stated" means the abstract did not say**, not that the paper lacks it. `Evidence base`, `Multi-site data`, `Farm context`, `Cost aspect` and `Open data / code` are the least complete.
+- **Full-text columns** were extracted by a language model from 990 papers (some scanned PDFs were read by OCR). The 25 abstract-only records have these columns blank. Check any figure before quoting it; `Extraction note` records problems found. `Uses AI/ML` was set to No where the full text showed no machine learning.
+- **"Verified"** means the DOI is registered and title, year and journal match Crossref/OpenAlex. Publisher pages were not opened and journals were not checked for predatory status.
+- `Primary domain` and `All domains` were assigned by a language-model helper from the title and abstract (7 labels; `Primary domain` takes the first label by a fixed priority). They overlap with `Main task`; use `Main task` for application analyses.
+- Some excluded records are still cited in the manuscript as context (`Cited in manuscript` = Yes).
 
-| Tag | Manuscript section |
-|---|---|
-| `2.1 Remote Sensing` | Section 2.1 — Remote Sensing and UAV Imaging |
-| `2.2 IoT` | Section 2.2 — IoT and In-Field Sensing |
-| `2.3 Robotics` | Section 2.3 — Robotics and Automation |
-| `2.4 AI Models` | Section 2.4 — AI Models and Data Analytics |
-| `2.5 Integration` | Section 2.5 — Integration and System Design |
-| `3.1 HTP/Phenotyping` | Section 3.1 — High-Throughput Phenotyping |
-| `3.2 CEA` | Section 3.2 — Controlled Environment Agriculture |
-| `4 Smallholders` | Section 4 — Technologies with Proven Practical Use |
-| `4/5 Practical/Adoption` | Sections 4–5 — Practical use and adoption pathways |
-| `5 Pathways` | Section 5 — Pathways to Adoption |
-| `Intro/Background` | Introduction or general background |
+## Cite and license
 
----
+Please cite the associated paper (citation to be added on publication). Data and search strategy are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## How to cite
-
-If you use this database or search strategy in your own work, please cite the associated paper:
-
->  *(Under soon)*
-
----
-
-## License
-
-The database and search strategy files in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt the material for any purpose, provided you give appropriate credit.
-
----
-
-## Contact
-
-Worasit Sangjan — worasitsangjan.ws@gmail.com
+Contact: Worasit Sangjan, [worasitsangjan.ws@gmail.com](mailto:worasitsangjan.ws@gmail.com)
