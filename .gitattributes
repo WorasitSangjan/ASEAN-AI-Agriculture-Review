@@ -1,0 +1,3 @@
+# Keep GitHub language stats from counting the BibTeX export as code
+*.bib linguist-detectable=false
+*.bib linguist-documentation
