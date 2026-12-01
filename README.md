@@ -22,7 +22,7 @@ Database behind the review *Artificial Intelligence Applications and Opportuniti
 |---|---|
 | **Included studies** | **1,015** (500 use AI/ML) |
 | Full text read / abstract only | 990 / 25 |
-| Countries | Indonesia 294 · Thailand 205 · Malaysia 181 · Vietnam 175 · Philippines 72 · Myanmar 22 · Cambodia 14 · Laos 12 · Singapore 6 · Brunei 5 · Timor-Leste 2 · region-wide 74 |
+| Countries | Indonesia 294 · Thailand 205 · Malaysia 181 · Vietnam 175 · Philippines 72 · Myanmar 22 · Cambodia 14 · Laos 12 · Singapore 6 · Brunei 5 · Timor-Leste 2 · region-wide 75 |
 | Main domains | Remote sensing 509 · ML/DL 477 · IoT / proximal sensing 191 · Adoption 91 · Robotics 68 · Phenotyping 20 · Other 43 |
 | Excluded (with reasons) | 433 |
 | Candidates still to verify | 1,237 |
