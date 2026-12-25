@@ -1,15 +1,12 @@
-# Web of Science and Scopus Queries (November 2026)
+# Web of Science and Scopus queries
 
-**Scope:** AI and enabling technologies (remote sensing, proximal/in-field sensing and IoT, robotics/automation, ML/DL, phenotyping) in agriculture across ASEAN member states and Timor-Leste.
-**Window:** 2019–2026 · **Document types:** Article, Review · **Language:** English
+All queries cover 2019–2026 and papers in English.
 
-Run **Query 1** in each database. Query 1 finds studies that name an ASEAN location in the title, abstract, or keywords. **Query 2** is optional: it finds studies with ASEAN-affiliated authors that don't name a location. It produces more noise, but it catches studies whose site appears only in the full text.
+## Web of Science
 
----
+### Query 1: ASEAN place name
 
-## Web of Science Core Collection (Advanced Search)
-
-### Query 1: topic + ASEAN location
+Run on 22 November 2026. 3,386 records.
 
 ```
 TS=(("artificial intelligence" OR "machine learning" OR "deep learning" OR "neural network*" OR "computer vision" OR "random forest" OR "support vector" OR CNN OR YOLO* OR "remote sensing" OR satellite OR Sentinel* OR Landsat OR UAV* OR drone* OR "unmanned aerial" OR hyperspectral OR multispectral OR LiDAR OR "Internet of Things" OR IoT OR "wireless sensor*" OR "smart farm*" OR "precision agricultur*" OR "proximal sens*" OR robot* OR "unmanned ground vehicle*" OR "autonomous vehicle*" OR phenotyp*)
@@ -18,7 +15,9 @@ AND (Indonesia* OR Vietnam* OR "Viet Nam" OR Thailand OR Malaysia* OR Philippine
 AND PY=(2019-2026) AND DT=(Article OR Review) AND LA=(English)
 ```
 
-### Query 2 (optional): ASEAN author affiliation, no location named
+### Query 2: author based in an ASEAN country
+
+Run in December 2026. 8,471 records. `#1` is the search-history number of Query 1.
 
 ```
 TS=(<same technology block as Query 1>) AND TS=(<same agriculture block as Query 1>)
@@ -27,19 +26,24 @@ AND PY=(2019-2026) AND DT=(Article OR Review) AND LA=(English)
 NOT #1
 ```
 
-(`#1` is the search-history number of Query 1.)
+### Query 3: post-harvest
 
-### Exporting
+Run on 23 December 2026. 2,707 records.
 
-1. Choose **Export → Tab delimited file** (or **Excel**). Under **Record content**, select **Full Record**.
-2. Web of Science exports at most 1,000 records at a time. Export in batches using **Records from… to…**, e.g. 1–1000, then 1001–2000.
-3. Save the files as `WoS_Q1_part1.txt`, `WoS_Q1_part2.txt`, and so on (and `WoS_Q2_...` if you ran Query 2).
+```
+TS=((postharvest OR "post-harvest" OR grading OR "fruit sorting" OR "quality sorting" OR ripeness OR maturity OR "shelf life" OR freshness OR "quality assessment" OR "quality evaluation" OR "quality classification" OR "quality prediction" OR "quality monitoring" OR "non-destructive" OR nondestructive OR "defect detection" OR "storage quality" OR "cold chain" OR drying OR dryer)
+AND ("machine learning" OR "deep learning" OR "neural network*" OR "artificial intelligence" OR "computer vision" OR "machine vision" OR "image processing" OR "image analysis" OR imaging OR hyperspectral OR multispectral OR "near infrared" OR NIR OR spectroscop* OR "electronic nose" OR "e-nose" OR "electronic tongue" OR sensor* OR "Internet of Things" OR IoT OR robot* OR acoustic)
+AND (fruit* OR vegetable* OR mango* OR durian OR longan OR rambutan OR pineapple* OR banana* OR papaya OR citrus OR pomelo OR "dragon fruit" OR guava OR jackfruit OR avocado OR tomato* OR chili OR chilli OR onion* OR shallot* OR potato* OR mushroom* OR rice OR paddy OR grain* OR maize OR corn OR cassava OR bean* OR coffee OR cocoa OR cacao OR "oil palm" OR "palm fruit" OR coconut OR rubber OR latex OR sugarcane OR tea OR pepper OR seed* OR egg* OR meat OR chicken OR beef OR pork OR fish OR shrimp OR prawn OR milk OR "bird* nest*" OR "agricultural product*" OR "agricultural produce"))
+AND (CU=(Indonesia OR Vietnam OR Thailand OR Malaysia OR Philippines OR Myanmar OR Cambodia OR Laos OR Singapore OR Brunei OR "Timor-Leste")
+  OR TS=(Indonesia* OR Vietnam* OR "Viet Nam" OR Thailand OR Malaysia* OR Philippine* OR Myanmar OR Cambodia* OR Laos OR "Lao PDR" OR Singapore OR Brunei OR "Timor-Leste" OR "Southeast Asia*" OR ASEAN OR Mekong))
+AND PY=(2019-2026) AND DT=(Article) AND LA=(English)
+```
 
----
+## Scopus
 
-## Scopus (Advanced document search)
+Not run. Given for reuse.
 
-### Query 1: topic + ASEAN location
+### Query 1: ASEAN place name
 
 ```
 TITLE-ABS-KEY ( ( "artificial intelligence" OR "machine learning" OR "deep learning" OR "neural network*" OR "computer vision" OR "random forest" OR "support vector" OR cnn OR yolo* OR "remote sensing" OR satellite OR sentinel* OR landsat OR uav* OR drone* OR "unmanned aerial" OR hyperspectral OR multispectral OR lidar OR "internet of things" OR iot OR "wireless sensor*" OR "smart farm*" OR "precision agricultur*" OR "proximal sens*" OR robot* OR "unmanned ground vehicle*" OR "autonomous vehicle*" OR phenotyp* )
@@ -50,30 +54,10 @@ AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
 AND ( LIMIT-TO ( LANGUAGE , "English" ) )
 ```
 
-### Query 2 (optional): ASEAN author affiliation
+### Query 2: author based in an ASEAN country
 
-Use the same technology and agriculture blocks as Query 1. Replace the location block with:
+Use the first two blocks of Query 1 and replace the place block with:
 
 ```
 AND AFFILCOUNTRY ( indonesia OR vietnam OR thailand OR malaysia OR philippines OR myanmar OR cambodia OR laos OR singapore OR brunei OR "timor-leste" )
 ```
-
-### Exporting
-
-1. Select all results, then choose **Export → CSV**.
-2. Tick **Citation information**, **Bibliographical information**, and **Abstract & keywords**.
-3. If there are more than 2,000 results, split the export by year: add `AND PUBYEAR = 2024` to the query, and so on.
-4. Save the files as `Scopus_Q1_2019-2022.csv`, `Scopus_Q1_2023.csv`, and so on.
-
----
-
-## After export
-
-Put all exported files in the `Paper_AI@Thai/exports_2026-11/` folder. They will then be:
-
-1. merged and deduplicated by DOI and normalised title, against each other and against `SEA_AI_database.csv` and `SEA_AI_excluded_records.csv`;
-2. screened against the criteria in `search_strategy.md` §4 (ASEAN site, agriculture, technology scope, no drone-spraying studies);
-3. added to the included and excluded files with `Source = WoS 2026-11` or `Scopus 2026-11`;
-4. counted for the PRISMA diagram (records identified per database → duplicates removed → screened → included).
-
-Record the date each search was run and the number of hits, so that these figures can be reported in the Methods section.

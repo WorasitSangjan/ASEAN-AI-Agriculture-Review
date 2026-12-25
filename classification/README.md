@@ -1,10 +1,12 @@
-# Classification code
+# Classification
 
-How the columns of `database/SEA_AI_database.csv` were assigned. Run order was keyword rules first, then language-model helpers, then manual checks.
+How the studies were labelled. The rules are in the [rulebook](RULEBOOK.md).
 
-- `tagger.py`: keyword rules applied to the title and abstract for `Main task`, `Platform / sensor`, `Method`, `Study type`, `Scale`, `Crop / commodity`, `Evidence base`, `Multi-season data`, `Multi-site data`, `Farm context`, `Cost aspect`, `Open data / code` and `Uses AI/ML`. The first matching rule wins; the order of rules is the priority.
-- `extract.py`: pattern-based extraction of `AI models / algorithms`, `Sensors / data sources`, `Hardware / software platform`, sub-national locations, reported metrics, `Data size`, `Deployment form`, and the aim and result sentences.
-- `prompts/fulltext_extraction.md` and `prompts/fulltext_extra_fields.md`: instructions given to language-model helpers that read each full-text PDF and filled the 13 `(full text)` columns.
-- `prompts/domain_labels.md`: instructions for assigning `All domains`. `Primary domain` is then taken from the labels by a fixed priority (Robotics / automation, IoT / proximal sensing, Phenotyping, Remote sensing, ML / DL, Adoption / enabling conditions, Other).
+| File | Content |
+|---|---|
+| `RULEBOOK.md` | Rules for including and labelling studies, and how well the codings agreed |
+| `tagger.py` | Keyword rules that gave the first labels from the title and abstract |
+| `extract.py` | Patterns that find models, sensors, locations, metrics and data size in the abstract |
+| `prompts/` | Instructions for the language models that read the full texts and assigned domains |
 
-Requires Python 3.9+ and pandas. Rules are keyword-based, so results are approximate (see Limitations in the main README). Full-text PDFs are not included because of publisher copyright.
+The first labels came from the code and were then checked against the full texts. To run the code, you need Python 3.9 or later, pandas, and your own copy of the abstracts.

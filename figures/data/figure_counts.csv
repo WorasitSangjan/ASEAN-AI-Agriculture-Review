@@ -1,0 +1,187 @@
+Figure,Group,Item,Studies,Percent,Using AI/ML,Percent using AI/ML
+2a,Country,Indonesia,375,27.1,206,54.9
+2a,Country,Thailand,337,24.4,203,60.2
+2a,Country,Malaysia,277,20.0,169,61.0
+2a,Country,Vietnam,190,13.7,120,63.2
+2a,Country,Philippines,81,5.9,48,59.3
+2a,Country,Singapore,39,2.8,13,33.3
+2a,Country,Cambodia,18,1.3,5,27.8
+2a,Country,Myanmar,17,1.2,7,41.2
+2a,Country,Laos,16,1.2,6,37.5
+2a,Country,Brunei,5,0.4,3,60.0
+2a,Country,Timor-Leste,1,0.1,1,100.0
+2b,Main task,Mapping,211,15.5,144,68.2
+2b,Main task,Water & drought,155,11.4,52,33.5
+2b,Main task,Disease & pests,151,11.1,130,86.1
+2b,Main task,Livestock & aquaculture,139,10.2,101,72.7
+2b,Main task,Growth & biomass,119,8.8,47,39.5
+2b,Main task,Yield forecasting,116,8.5,72,62.1
+2b,Main task,Soil & fertility,107,7.9,57,53.3
+2b,Main task,Smart farm / IoT control,77,5.7,21,27.3
+2b,Main task,Produce quality,61,4.5,50,82.0
+2b,Main task,Fruit & tree detection,49,3.6,43,87.8
+2b,Main task,Adoption & policy,49,3.6,5,10.2
+2b,Main task,Robotics & machines,45,3.3,16,35.6
+2b,Main task,Climate & land,30,2.2,13,43.3
+2b,Main task,Weed management,13,1.0,11,84.6
+2b,Main task,Other / general,37,2.7,17,45.9
+2c,Year,2019,66,4.9,31,47.0
+2c,Year,2020,86,6.3,35,40.7
+2c,Year,2021,112,8.2,58,51.8
+2c,Year,2022,153,11.3,85,55.6
+2c,Year,2023,160,11.8,85,53.1
+2c,Year,2024,199,14.6,119,59.8
+2c,Year,2025,303,22.3,190,62.7
+2c,Year,2026,280,20.6,176,62.9
+3,Platform,Satellite,475,35.0,256,53.9
+3,Platform,UAV / drone,172,12.7,99,57.6
+3,Platform,IoT / sensor network,244,18.0,78,32.0
+3,Platform,Camera / smartphone,318,23.4,241,75.8
+3,Platform,Ground spectroscopy,143,10.5,88,61.5
+3,Platform,Robot / vehicle,47,3.5,18,38.3
+5a,AI model,ANN / MLP,239,30.7,,
+5a,AI model,Random Forest,227,29.1,,
+5a,AI model,SVM / SVR,165,21.2,,
+5a,AI model,CNN,89,11.4,,
+5a,AI model,YOLO (all versions),73,9.4,,
+5a,AI model,K-means / clustering,57,7.3,,
+5a,AI model,Decision tree / CART,57,7.3,,
+5a,AI model,Ensemble / stacking,57,7.3,,
+5a,AI model,ResNet,53,6.8,,
+5a,AI model,k-NN,53,6.8,,
+5a,AI model,XGBoost,48,6.2,,
+5a,AI model,Gradient boosting,48,6.2,,
+5b,Model type: Deep learning,2019,7,22.6,,
+5b,Model type: Deep learning,2020,8,22.9,,
+5b,Model type: Deep learning,2021,20,34.5,,
+5b,Model type: Deep learning,2022,32,37.6,,
+5b,Model type: Deep learning,2023,43,50.6,,
+5b,Model type: Deep learning,2024,52,43.7,,
+5b,Model type: Deep learning,2025,88,46.3,,
+5b,Model type: Deep learning,2026,85,48.3,,
+5b,Model type: Tree-based,2019,11,35.5,,
+5b,Model type: Tree-based,2020,20,57.1,,
+5b,Model type: Tree-based,2021,21,36.2,,
+5b,Model type: Tree-based,2022,26,30.6,,
+5b,Model type: Tree-based,2023,32,37.6,,
+5b,Model type: Tree-based,2024,46,38.7,,
+5b,Model type: Tree-based,2025,77,40.5,,
+5b,Model type: Tree-based,2026,71,40.3,,
+5b,Model type: Shallow neural network,2019,12,38.7,,
+5b,Model type: Shallow neural network,2020,8,22.9,,
+5b,Model type: Shallow neural network,2021,23,39.7,,
+5b,Model type: Shallow neural network,2022,47,55.3,,
+5b,Model type: Shallow neural network,2023,23,27.1,,
+5b,Model type: Shallow neural network,2024,33,27.7,,
+5b,Model type: Shallow neural network,2025,52,27.4,,
+5b,Model type: Shallow neural network,2026,41,23.3,,
+5b,Model type: SVM or k-NN,2019,10,32.3,,
+5b,Model type: SVM or k-NN,2020,13,37.1,,
+5b,Model type: SVM or k-NN,2021,17,29.3,,
+5b,Model type: SVM or k-NN,2022,22,25.9,,
+5b,Model type: SVM or k-NN,2023,12,14.1,,
+5b,Model type: SVM or k-NN,2024,29,24.4,,
+5b,Model type: SVM or k-NN,2025,53,27.9,,
+5b,Model type: SVM or k-NN,2026,36,20.5,,
+6a,"Evidence, all on-farm AI studies",Used under farm or field conditions,57,7.5,,
+6a,"Evidence, all on-farm AI studies","Farmers surveyed, consulted or supplying data",79,10.4,,
+6a,"Evidence, all on-farm AI studies",Cost of the tool or system in money,11,1.4,,
+6a,"Evidence, all on-farm AI studies","Tested on a separate site, season or independent set",73,9.6,,
+6a,"Evidence, all on-farm AI studies",Link to data or code,78,10.2,,
+6a,"Evidence, all on-farm AI studies",Held-out data or cross-validation,569,74.7,,
+6b,"Evidence, Rice & field crops",Used under farm or field conditions,3,1.6,,
+6b,"Evidence, Rice & field crops","Farmers surveyed, consulted or supplying data",21,11.3,,
+6b,"Evidence, Rice & field crops",Cost of the tool or system in money,2,1.1,,
+6b,"Evidence, Rice & field crops","Tested on a separate site, season or independent set",19,10.2,,
+6b,"Evidence, Rice & field crops",Link to data or code,21,11.3,,
+6b,"Evidence, Rice & field crops",Held-out data or cross-validation,132,71.0,,
+6b,"Evidence, Plantation crops",Used under farm or field conditions,5,2.4,,
+6b,"Evidence, Plantation crops","Farmers surveyed, consulted or supplying data",17,8.3,,
+6b,"Evidence, Plantation crops",Cost of the tool or system in money,0,0.0,,
+6b,"Evidence, Plantation crops","Tested on a separate site, season or independent set",28,13.7,,
+6b,"Evidence, Plantation crops",Link to data or code,26,12.7,,
+6b,"Evidence, Plantation crops",Held-out data or cross-validation,159,77.6,,
+6b,"Evidence, Fruit & vegetables",Used under farm or field conditions,18,15.0,,
+6b,"Evidence, Fruit & vegetables","Farmers surveyed, consulted or supplying data",14,11.7,,
+6b,"Evidence, Fruit & vegetables",Cost of the tool or system in money,3,2.5,,
+6b,"Evidence, Fruit & vegetables","Tested on a separate site, season or independent set",7,5.8,,
+6b,"Evidence, Fruit & vegetables",Link to data or code,13,10.8,,
+6b,"Evidence, Fruit & vegetables",Held-out data or cross-validation,92,76.7,,
+6b,"Evidence, Aquaculture & livestock",Used under farm or field conditions,23,20.7,,
+6b,"Evidence, Aquaculture & livestock","Farmers surveyed, consulted or supplying data",17,15.3,,
+6b,"Evidence, Aquaculture & livestock",Cost of the tool or system in money,3,2.7,,
+6b,"Evidence, Aquaculture & livestock","Tested on a separate site, season or independent set",5,4.5,,
+6b,"Evidence, Aquaculture & livestock",Link to data or code,9,8.1,,
+6b,"Evidence, Aquaculture & livestock",Held-out data or cross-validation,88,79.3,,
+7a,Post-harvest: Oil palm,Ripeness & maturity,24,,,
+7a,Post-harvest: Oil palm,"Sorting, grading & sizing",5,,,
+7a,Post-harvest: Oil palm,Internal quality & composition,5,,,
+7a,Post-harvest: Oil palm,Freshness & shelf life,0,,,
+7a,Post-harvest: Oil palm,"Disease, damage & contamination",1,,,
+7a,Post-harvest: Oil palm,"Drying, storage & logistics",0,,,
+7a,"Post-harvest: Durian, mango, banana",Ripeness & maturity,20,,,
+7a,"Post-harvest: Durian, mango, banana","Sorting, grading & sizing",6,,,
+7a,"Post-harvest: Durian, mango, banana",Internal quality & composition,12,,,
+7a,"Post-harvest: Durian, mango, banana",Freshness & shelf life,0,,,
+7a,"Post-harvest: Durian, mango, banana","Disease, damage & contamination",7,,,
+7a,"Post-harvest: Durian, mango, banana","Drying, storage & logistics",4,,,
+7a,Post-harvest: Other fruit,Ripeness & maturity,19,,,
+7a,Post-harvest: Other fruit,"Sorting, grading & sizing",28,,,
+7a,Post-harvest: Other fruit,Internal quality & composition,16,,,
+7a,Post-harvest: Other fruit,Freshness & shelf life,2,,,
+7a,Post-harvest: Other fruit,"Disease, damage & contamination",10,,,
+7a,Post-harvest: Other fruit,"Drying, storage & logistics",4,,,
+7a,Post-harvest: Vegetables & cassava,Ripeness & maturity,1,,,
+7a,Post-harvest: Vegetables & cassava,"Sorting, grading & sizing",1,,,
+7a,Post-harvest: Vegetables & cassava,Internal quality & composition,10,,,
+7a,Post-harvest: Vegetables & cassava,Freshness & shelf life,4,,,
+7a,Post-harvest: Vegetables & cassava,"Disease, damage & contamination",3,,,
+7a,Post-harvest: Vegetables & cassava,"Drying, storage & logistics",3,,,
+7a,Post-harvest: Rice & maize,Ripeness & maturity,0,,,
+7a,Post-harvest: Rice & maize,"Sorting, grading & sizing",4,,,
+7a,Post-harvest: Rice & maize,Internal quality & composition,1,,,
+7a,Post-harvest: Rice & maize,Freshness & shelf life,7,,,
+7a,Post-harvest: Rice & maize,"Disease, damage & contamination",4,,,
+7a,Post-harvest: Rice & maize,"Drying, storage & logistics",5,,,
+7a,Post-harvest: Coffee & cocoa,Ripeness & maturity,0,,,
+7a,Post-harvest: Coffee & cocoa,"Sorting, grading & sizing",2,,,
+7a,Post-harvest: Coffee & cocoa,Internal quality & composition,6,,,
+7a,Post-harvest: Coffee & cocoa,Freshness & shelf life,0,,,
+7a,Post-harvest: Coffee & cocoa,"Disease, damage & contamination",2,,,
+7a,Post-harvest: Coffee & cocoa,"Drying, storage & logistics",3,,,
+7a,"Post-harvest: Meat, eggs & fish",Ripeness & maturity,0,,,
+7a,"Post-harvest: Meat, eggs & fish","Sorting, grading & sizing",5,,,
+7a,"Post-harvest: Meat, eggs & fish",Internal quality & composition,3,,,
+7a,"Post-harvest: Meat, eggs & fish",Freshness & shelf life,16,,,
+7a,"Post-harvest: Meat, eggs & fish","Disease, damage & contamination",6,,,
+7a,"Post-harvest: Meat, eggs & fish","Drying, storage & logistics",4,,,
+7a,Post-harvest: Other / mixed,Ripeness & maturity,0,,,
+7a,Post-harvest: Other / mixed,"Sorting, grading & sizing",6,,,
+7a,Post-harvest: Other / mixed,Internal quality & composition,10,,,
+7a,Post-harvest: Other / mixed,Freshness & shelf life,0,,,
+7a,Post-harvest: Other / mixed,"Disease, damage & contamination",1,,,
+7a,Post-harvest: Other / mixed,"Drying, storage & logistics",3,,,
+7b,Post-harvest sensing,RGB camera / computer vision,108,39.6,,
+7b,Post-harvest sensing,"Spectroscopy (NIR, Vis-NIR, Raman)",101,37.0,,
+7b,Post-harvest sensing,"Acoustic, RF or impedance",36,13.2,,
+7b,Post-harvest sensing,"Thermal, laser or fluorescence imaging",26,9.5,,
+7b,Post-harvest sensing,Hyperspectral / multispectral,23,8.4,,
+7b,Post-harvest sensing,IoT / sensor node,23,8.4,,
+7b,Post-harvest sensing,E-nose / gas sensor,13,4.8,,
+7c,Post-harvest country,Thailand,118,43.2,,
+7c,Post-harvest country,Indonesia,66,24.2,,
+7c,Post-harvest country,Malaysia,55,20.1,,
+7c,Post-harvest country,Vietnam,23,8.4,,
+7c,Post-harvest country,Philippines,5,1.8,,
+7c,Post-harvest country,Singapore,2,0.7,,
+7c,Post-harvest country,Myanmar,2,0.7,,
+7c,Post-harvest country,Southeast Asia (regional),1,0.4,,
+7c,Post-harvest country,Cambodia,1,0.4,,
+S1a,Study type,"Adoption, policy & socio-economic study",48,3.5,6,12.5
+S1a,Study type,Applied analysis / case study,337,24.8,111,32.9
+S1a,Study type,"Technical development (method, system or prototype)",974,71.7,662,68.0
+S1b,Spatial scale,Field / farm / lab,617,45.4,358,58.0
+S1b,Spatial scale,Local (district / province / basin),356,26.2,198,55.6
+S1b,Spatial scale,National,86,6.3,46,53.5
+S1b,Spatial scale,Not stated,222,16.3,126,56.8
+S1b,Spatial scale,Regional / multi-country,78,5.7,51,65.4

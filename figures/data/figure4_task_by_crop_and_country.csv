@@ -1,0 +1,223 @@
+Panel,Crop or country,Main task,Studies,Using AI/ML
+a,Rice,Mapping,79,54
+a,Rice,Water & drought,48,17
+a,Rice,Disease & pests,28,21
+a,Rice,Growth & biomass,24,10
+a,Rice,Yield forecasting,57,30
+a,Rice,Soil & fertility,18,7
+a,Rice,Smart farm / IoT control,4,0
+a,Rice,Produce quality,10,9
+a,Rice,Fruit & tree detection,2,2
+a,Rice,Adoption & policy,13,1
+a,Rice,Robotics & machines,6,0
+a,Rice,Climate & land,9,2
+a,Rice,Weed management,5,5
+a,Rice,Other / general,4,3
+a,Maize,Mapping,4,4
+a,Maize,Water & drought,3,0
+a,Maize,Disease & pests,3,3
+a,Maize,Growth & biomass,2,1
+a,Maize,Yield forecasting,7,5
+a,Maize,Soil & fertility,4,4
+a,Maize,Produce quality,1,1
+a,Maize,Fruit & tree detection,1,1
+a,Maize,Climate & land,3,2
+a,Maize,Other / general,1,1
+a,Cassava,Disease & pests,6,5
+a,Cassava,Growth & biomass,8,1
+a,Cassava,Yield forecasting,2,1
+a,Cassava,Robotics & machines,1,1
+a,Cassava,Weed management,2,2
+a,Oil palm,Mapping,32,23
+a,Oil palm,Water & drought,12,4
+a,Oil palm,Disease & pests,42,36
+a,Oil palm,Growth & biomass,20,6
+a,Oil palm,Yield forecasting,13,9
+a,Oil palm,Soil & fertility,17,10
+a,Oil palm,Smart farm / IoT control,1,0
+a,Oil palm,Produce quality,14,13
+a,Oil palm,Fruit & tree detection,26,22
+a,Oil palm,Adoption & policy,3,1
+a,Oil palm,Robotics & machines,7,4
+a,Oil palm,Climate & land,6,4
+a,Oil palm,Other / general,5,0
+a,Rubber,Mapping,14,10
+a,Rubber,Water & drought,3,0
+a,Rubber,Disease & pests,5,3
+a,Rubber,Growth & biomass,12,6
+a,Rubber,Yield forecasting,3,2
+a,Rubber,Robotics & machines,5,1
+a,Rubber,Climate & land,2,0
+a,Rubber,Other / general,2,2
+a,Sugarcane,Mapping,3,3
+a,Sugarcane,Water & drought,2,0
+a,Sugarcane,Disease & pests,3,3
+a,Sugarcane,Growth & biomass,4,3
+a,Sugarcane,Yield forecasting,6,4
+a,Sugarcane,Soil & fertility,2,1
+a,Sugarcane,Produce quality,1,0
+a,Sugarcane,Fruit & tree detection,1,1
+a,Sugarcane,Climate & land,1,0
+a,Sugarcane,Weed management,2,1
+a,Sugarcane,Other / general,3,2
+a,Coffee,Mapping,6,6
+a,Coffee,Disease & pests,6,6
+a,Coffee,Growth & biomass,3,2
+a,Coffee,Yield forecasting,8,5
+a,Coffee,Soil & fertility,3,2
+a,Coffee,Produce quality,1,1
+a,Coffee,Climate & land,2,2
+a,Coffee,Other / general,1,1
+a,"Cocoa, tea, coconut",Mapping,4,2
+a,"Cocoa, tea, coconut",Water & drought,2,2
+a,"Cocoa, tea, coconut",Disease & pests,3,3
+a,"Cocoa, tea, coconut",Growth & biomass,2,2
+a,"Cocoa, tea, coconut",Yield forecasting,3,3
+a,"Cocoa, tea, coconut",Soil & fertility,2,0
+a,"Cocoa, tea, coconut",Produce quality,2,0
+a,"Cocoa, tea, coconut",Fruit & tree detection,1,1
+a,"Cocoa, tea, coconut",Robotics & machines,1,0
+a,"Cocoa, tea, coconut",Climate & land,1,0
+a,Fruit,Mapping,6,5
+a,Fruit,Water & drought,7,4
+a,Fruit,Disease & pests,27,25
+a,Fruit,Growth & biomass,6,3
+a,Fruit,Yield forecasting,3,3
+a,Fruit,Soil & fertility,5,5
+a,Fruit,Smart farm / IoT control,2,1
+a,Fruit,Produce quality,19,13
+a,Fruit,Fruit & tree detection,9,8
+a,Fruit,Adoption & policy,1,0
+a,Fruit,Robotics & machines,8,2
+a,Fruit,Other / general,2,1
+a,Vegetables,Mapping,1,0
+a,Vegetables,Water & drought,11,3
+a,Vegetables,Disease & pests,12,11
+a,Vegetables,Growth & biomass,20,6
+a,Vegetables,Yield forecasting,6,4
+a,Vegetables,Soil & fertility,18,6
+a,Vegetables,Smart farm / IoT control,33,10
+a,Vegetables,Produce quality,4,4
+a,Vegetables,Fruit & tree detection,2,2
+a,Vegetables,Adoption & policy,2,0
+a,Vegetables,Robotics & machines,4,3
+a,Vegetables,Weed management,2,1
+a,Vegetables,Other / general,1,0
+a,Aquaculture,Mapping,14,6
+a,Aquaculture,Water & drought,1,0
+a,Aquaculture,Disease & pests,1,1
+a,Aquaculture,Livestock & aquaculture,79,52
+a,Aquaculture,Soil & fertility,1,1
+a,Aquaculture,Smart farm / IoT control,2,1
+a,Aquaculture,Produce quality,1,1
+a,Aquaculture,Robotics & machines,2,1
+a,Livestock,Livestock & aquaculture,60,49
+a,Livestock,Smart farm / IoT control,2,0
+a,Livestock,Robotics & machines,2,0
+b,Indonesia,Mapping,69,53
+b,Indonesia,Water & drought,39,9
+b,Indonesia,Disease & pests,37,31
+b,Indonesia,Livestock & aquaculture,22,13
+b,Indonesia,Growth & biomass,42,21
+b,Indonesia,Yield forecasting,33,20
+b,Indonesia,Soil & fertility,38,20
+b,Indonesia,Smart farm / IoT control,19,5
+b,Indonesia,Produce quality,8,6
+b,Indonesia,Fruit & tree detection,17,13
+b,Indonesia,Adoption & policy,18,1
+b,Indonesia,Robotics & machines,9,3
+b,Indonesia,Climate & land,12,4
+b,Indonesia,Other / general,12,7
+b,Thailand,Mapping,28,24
+b,Thailand,Water & drought,37,14
+b,Thailand,Disease & pests,32,27
+b,Thailand,Livestock & aquaculture,59,48
+b,Thailand,Growth & biomass,32,13
+b,Thailand,Yield forecasting,34,23
+b,Thailand,Soil & fertility,22,11
+b,Thailand,Smart farm / IoT control,21,5
+b,Thailand,Produce quality,22,16
+b,Thailand,Fruit & tree detection,4,4
+b,Thailand,Adoption & policy,10,2
+b,Thailand,Robotics & machines,13,3
+b,Thailand,Climate & land,7,4
+b,Thailand,Weed management,6,4
+b,Thailand,Other / general,10,5
+b,Malaysia,Mapping,26,19
+b,Malaysia,Water & drought,27,15
+b,Malaysia,Disease & pests,49,41
+b,Malaysia,Livestock & aquaculture,25,15
+b,Malaysia,Growth & biomass,19,9
+b,Malaysia,Yield forecasting,14,9
+b,Malaysia,Soil & fertility,17,10
+b,Malaysia,Smart farm / IoT control,20,3
+b,Malaysia,Produce quality,15,13
+b,Malaysia,Fruit & tree detection,22,20
+b,Malaysia,Adoption & policy,10,2
+b,Malaysia,Robotics & machines,17,7
+b,Malaysia,Climate & land,5,1
+b,Malaysia,Weed management,4,4
+b,Malaysia,Other / general,7,1
+b,Vietnam,Mapping,52,35
+b,Vietnam,Water & drought,20,5
+b,Vietnam,Disease & pests,18,17
+b,Vietnam,Livestock & aquaculture,20,14
+b,Vietnam,Growth & biomass,5,1
+b,Vietnam,Yield forecasting,17,12
+b,Vietnam,Soil & fertility,14,10
+b,Vietnam,Smart farm / IoT control,7,3
+b,Vietnam,Produce quality,12,12
+b,Vietnam,Fruit & tree detection,5,5
+b,Vietnam,Adoption & policy,9,0
+b,Vietnam,Robotics & machines,3,1
+b,Vietnam,Climate & land,4,2
+b,Vietnam,Weed management,2,2
+b,Vietnam,Other / general,2,1
+b,Philippines,Mapping,12,6
+b,Philippines,Water & drought,12,2
+b,Philippines,Disease & pests,10,9
+b,Philippines,Livestock & aquaculture,8,7
+b,Philippines,Growth & biomass,11,3
+b,Philippines,Yield forecasting,8,6
+b,Philippines,Soil & fertility,4,3
+b,Philippines,Smart farm / IoT control,5,4
+b,Philippines,Produce quality,3,3
+b,Philippines,Fruit & tree detection,1,1
+b,Philippines,Adoption & policy,1,0
+b,Philippines,Robotics & machines,1,1
+b,Philippines,Climate & land,3,2
+b,Philippines,Other / general,2,1
+b,Singapore,Water & drought,5,2
+b,Singapore,Disease & pests,3,3
+b,Singapore,Livestock & aquaculture,2,1
+b,Singapore,Growth & biomass,7,0
+b,Singapore,Yield forecasting,3,2
+b,Singapore,Soil & fertility,11,2
+b,Singapore,Smart farm / IoT control,4,1
+b,Singapore,Adoption & policy,1,0
+b,Singapore,Robotics & machines,1,1
+b,Singapore,Other / general,2,1
+b,Myanmar,Mapping,8,4
+b,Myanmar,Water & drought,1,0
+b,Myanmar,Livestock & aquaculture,1,1
+b,Myanmar,Yield forecasting,2,0
+b,Myanmar,Soil & fertility,1,1
+b,Myanmar,Adoption & policy,3,0
+b,Myanmar,Climate & land,1,1
+b,Cambodia,Mapping,5,3
+b,Cambodia,Water & drought,6,0
+b,Cambodia,Growth & biomass,1,0
+b,Cambodia,Yield forecasting,2,1
+b,Cambodia,Adoption & policy,1,0
+b,Cambodia,Climate & land,2,1
+b,Cambodia,Other / general,1,0
+b,Laos,Mapping,10,4
+b,Laos,Water & drought,3,1
+b,Laos,Growth & biomass,1,0
+b,Laos,Yield forecasting,1,0
+b,Laos,Weed management,1,1
+b,Brunei,Disease & pests,1,1
+b,Brunei,Livestock & aquaculture,2,2
+b,Brunei,Growth & biomass,1,0
+b,Brunei,Smart farm / IoT control,1,0
+b,Timor-Leste,Mapping,1,1

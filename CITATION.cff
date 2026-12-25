@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below."
+title: "Artificial Intelligence in ASEAN Agriculture: literature database, search strategy and classification rules"
+type: dataset
+authors:
+  - family-names: Sangjan
+    given-names: Worasit
+  - family-names: Peanusaha
+    given-names: Sirapoom
+  - family-names: Pawikhum
+    given-names: Kittiphum
+  - family-names: Khuimphukhieo
+    given-names: Ittipon
+date-released: "2026-12-25"
+url: "https://github.com/WorasitSangjan/ASEAN-AI-Agriculture-Review"
+license: CC-BY-4.0
+keywords:
+  - artificial intelligence
+  - precision agriculture
+  - remote sensing
+  - ASEAN
+  - Southeast Asia
