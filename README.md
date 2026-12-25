@@ -8,7 +8,7 @@
 
 Research articles (2019–2026) on AI, sensing, robotics and other digital tools in agriculture, covering the ten ASEAN states and Timor-Leste. This is the database for the review *Artificial Intelligence Applications and Opportunities Across the Diverse Agricultural Systems of ASEAN* (in preparation).
 
-![Map of ASEAN and Timor-Leste showing the share of on-farm studies in each country](figures/overview.png)
+![On-farm studies by country, main task and year](figures/overview.png)
 
 ## At a glance
 
@@ -19,7 +19,7 @@ Research articles (2019–2026) on AI, sensing, robotics and other digital tools
 | Full text read / abstract only | 1,608 / 24 |
 | Countries | Thailand 455 · Indonesia 441 · Malaysia 332 · Vietnam 213 · Philippines 86 · Singapore 41 · Myanmar 19 · Cambodia 19 · Laos 16 · Brunei 5 · Timor-Leste 1 · region-wide 29 |
 
-*On-farm*: measured on living plants or animals, or in the field. *Post-harvest*: measured on harvested produce. The map shows on-farm studies; the table counts all studies.
+*On-farm*: measured on living plants or animals, or in the field. *Post-harvest*: measured on harvested produce. The figure shows on-farm studies; the table counts all studies.
 
 ## Start here
 
