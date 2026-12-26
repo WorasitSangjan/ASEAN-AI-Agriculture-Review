@@ -87,7 +87,7 @@ The same topic terms, with an author based in one of the 11 countries. Of 8,471 
 
 Post-harvest terms. The study site was confirmed in the full text.
 
-Screening decisions for sets H, J, K and L, and for the re-screened records of set M, are in [`database/search_logs/`](../database/search_logs/).
+Screening decisions for sets H and J to N are in [`database/search_logs/`](../database/search_logs/).
 
 ## 3. Screening
 
@@ -101,4 +101,15 @@ All records were screened with the same rules, given in the [rulebook](../classi
 | Type | Original research article with a DOI, in an indexed journal |
 | Year | 2019 to 2026 |
 
-Excluded records and their reasons are in [`SEA_AI_excluded_records.csv`](../database/SEA_AI_excluded_records.csv).
+**First filter for sets J, K and L.** New records went through keyword rules before they were checked by title and abstract. A record passed when it had:
+
+1. an agricultural subject in the title (set J: title or abstract preview);
+2. an AI, sensing or robotics method in the title or abstract;
+3. no off-scope topic in the title, such as forestry, land use, hazards, health, economics or energy;
+4. an ASEAN place in the title or abstract, and no site outside ASEAN.
+
+Drone-spraying studies were removed at this step. Later, those guided by sensing or an algorithm were allowed (rule F7 in the rulebook). Records that passed all rules except the place name went to the candidates file.
+
+**Sets M and N.** A language model screened the titles and abstracts with written instructions ([author country](../pipeline/prompts/screening_author_country.md), [post-harvest](../pipeline/prompts/screening_postharvest.md)). For set N, keyword rules first picked 848 records. Papers that passed were kept only after the full text confirmed the study site.
+
+The keyword rules are in [`03_screen_records.py`](../pipeline/03_screen_records.py). Excluded records and their reasons are in [`SEA_AI_excluded_records.csv`](../database/SEA_AI_excluded_records.csv).

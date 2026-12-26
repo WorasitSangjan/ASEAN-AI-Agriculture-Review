@@ -5,7 +5,8 @@
 - Closed the database at 1,632 studies.
 - Added 219 studies after screening 1,964 records skipped earlier in the author-country search, and after checking 48 papers that do not name their site.
 - Removed abstracts from the public files.
-- Added the database guide, citation file and figure data.
+- Added the database guide, citation file, figure data, the full pipeline code and the second coding.
+- Added the screening decisions of the author-country and post-harvest searches.
 
 ## 24 December 2026
 

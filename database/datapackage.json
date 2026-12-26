@@ -1621,6 +1621,102 @@
       }
     },
     {
+      "name": "log-wos-author",
+      "path": "search_logs/SEA_AI_wos_author_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "Decisions for the Web of Science author-country search (Dec 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "WoS ID",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Journal",
+            "type": "string"
+          },
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          },
+          {
+            "name": "Note",
+            "type": "string"
+          },
+          {
+            "name": "In the database",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "log-wos-postharvest",
+      "path": "search_logs/SEA_AI_wos_postharvest_results.csv",
+      "profile": "tabular-data-resource",
+      "title": "Decisions for the Web of Science post-harvest search (Dec 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "WoS ID",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Publication year (issue year)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "description": "Published title"
+          },
+          {
+            "name": "Journal",
+            "type": "string"
+          },
+          {
+            "name": "DOI",
+            "type": "string"
+          },
+          {
+            "name": "Decision",
+            "type": "string",
+            "description": "Screening decision"
+          },
+          {
+            "name": "Note",
+            "type": "string"
+          },
+          {
+            "name": "In the database",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
       "name": "log-wos-author-rescreen",
       "path": "search_logs/SEA_AI_wos_author_rescreen_results.csv",
       "profile": "tabular-data-resource",

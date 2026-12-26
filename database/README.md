@@ -14,7 +14,7 @@ The CSV files are the master copies.
 | `SEA_AI_reviews.csv` | 59 review papers |
 | `SEA_AI_resources.csv` | 38 dataset, hardware, software or method papers |
 | `SEA_AI_candidates.csv` | 944 records with no ASEAN site found in the title or abstract |
-| `search_logs/` | Search results with screening decisions |
+| `search_logs/` | Search results with screening decisions, one file per search |
 | `datapackage.json` | Description of every file and column (Frictionless format) |
 
 Only the included studies are counted in the review.

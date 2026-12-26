@@ -1,6 +1,6 @@
 # Artificial Intelligence in ASEAN Agriculture
 
-### Literature database, search strategy and classification rules
+### Literature database, search strategy and code
 
 ![Studies](https://img.shields.io/badge/Included_studies-1%2C632-2a7f62)
 ![Period](https://img.shields.io/badge/Period-2019%E2%80%932026-blue)
@@ -32,6 +32,7 @@ Research articles (2019–2026) on AI, sensing, robotics and other digital tools
 | Get the numbers behind the figures | [Figure data](figures/data/) |
 | See the inclusion and labelling rules | [Rulebook](classification/RULEBOOK.md) |
 | Repeat the search | [Search strategy](search-strategy/) |
+| See or reuse the code | [Pipeline](pipeline/) |
 | See the history | [Changelog](CHANGELOG.md) |
 
 Example: on-farm rice studies in Vietnam that use AI.
@@ -53,6 +54,8 @@ print(rice[["Year", "Title", "DOI / link"]])
 3. **Read** the full text to confirm the study site and record the details.
 4. **Label** each study by country, crop, task, platform and AI use, then code it a second time.
 
+The code for each step, and what was done by code, language models or people, is in the [pipeline](pipeline/).
+
 **Included:** original research articles with a DOI, in an indexed journal, with a site or data in ASEAN or Timor-Leste, where a digital tool or its adoption is a main part.
 
 **Not counted:** reviews, dataset papers and hardware descriptions. They are kept in separate files.
@@ -61,7 +64,7 @@ print(rice[["Year", "Title", "DOI / link"]])
 
 ## Limits
 
-- Language models read the papers and did the second coding. Check the original paper before you quote a number.
+- Language models screened part of the records, read the papers and did the second coding. Check the original paper before you quote a number.
 - The two codings agreed on 97% of AI labels, 97% of stage labels, 92% of countries and 72% of main tasks.
 - "Not stated" means the abstract does not say. It does not mean "no".
 - Scopus was searched only until May 2026.

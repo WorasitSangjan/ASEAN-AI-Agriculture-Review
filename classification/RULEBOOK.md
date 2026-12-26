@@ -52,8 +52,10 @@ Each study was coded a second time from its full-text notes. A third coding sett
 |---|---|---|
 | Uses AI/ML | 97% | 0.94 |
 | Stage | 97% | 0.89 |
-| Country | 92% | |
+| Country | 92% | 0.90 |
 | Main task | 72% | 0.69 |
+
+Both codings are in [`second_coding.csv`](second_coding.csv).
 
 - The 219 studies added on 25 December 2026 were labelled once, from the full text.
 - The second and third coders were language models. The authors plan to check 100 random papers.

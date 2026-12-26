@@ -6,3 +6,7 @@ Thumbs.db
 # Manuscript drafts (not part of the open data repo)
 *.docx
 
+
+# Python
+__pycache__/
+*.pyc

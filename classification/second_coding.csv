@@ -1,0 +1,1500 @@
+Record ID,Uses AI/ML (first),Uses AI/ML (second),Stage (first),Stage (second),Country (first),Country (second),Main task (first),Main task (second)
+AAI-0002,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0003,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0005,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0007,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0009,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0010,No,No,On-farm,On-farm,Cambodia; Philippines; Vietnam,Cambodia; Philippines; Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0014,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0016,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Yield & production forecasting,Yield & production forecasting
+AAI-0017,Yes,Yes,On-farm,On-farm,Thailand,,Disease & pest detection,Disease & pest detection
+AAI-0018,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0020,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0021,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0024,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,"Crop growth, biomass & carbon"
+AAI-0025,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0026,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0027,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Other / general
+AAI-0029,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0030,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0031,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0032,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0034,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-0036,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0037,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0038,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought",Smart farm monitoring & control (IoT)
+AAI-0039,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0040,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0041,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0042,No,No,On-farm,On-farm,Southeast Asia (regional),,Disease & pest detection,Disease & pest detection
+AAI-0043,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0044,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0045,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0046,No,No,On-farm,On-farm,Cambodia,Cambodia,Other / general,Other / general
+AAI-0049,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0050,Yes,Yes,On-farm,On-farm,Thailand,,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0051,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0053,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0054,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0057,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0058,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0062,Yes,Yes,On-farm,On-farm,Malaysia,Thailand,Yield & production forecasting,Smart farm monitoring & control (IoT)
+AAI-0063,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0066,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Climate & land suitability
+AAI-0067,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Water, irrigation & drought"
+AAI-0070,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Yield & production forecasting
+AAI-0071,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0072,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0074,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Disease & pest detection,Disease & pest detection
+AAI-0075,No,No,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0077,No,No,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),"Adoption, policy & socio-economic"
+AAI-0080,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0081,No,No,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0082,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0083,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0084,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0086,No,No,Post-harvest,Post-harvest,Philippines,Philippines,Other / general,"Produce quality, grading & authenticity"
+AAI-0087,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0088,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0089,Yes,Yes,On-farm,On-farm,Malaysia,,Disease & pest detection,Disease & pest detection
+AAI-0090,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0093,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0094,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0095,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0096,No,No,On-farm,On-farm,Malaysia,,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0097,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0098,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Smart farm monitoring & control (IoT)
+AAI-0099,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0100,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0101,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0103,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Climate & land suitability
+AAI-0105,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-0106,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0107,Yes,Yes,Post-harvest,Post-harvest,Philippines,Philippines,Smart farm monitoring & control (IoT),"Produce quality, grading & authenticity"
+AAI-0108,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0109,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0110,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0114,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0115,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),"Water, irrigation & drought"
+AAI-0116,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0117,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0118,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0119,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0120,Yes,Yes,On-farm,On-farm,Philippines,,Crop & plantation mapping,Crop & plantation mapping
+AAI-0121,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0122,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0125,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0126,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0128,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0129,No,No,On-farm,On-farm,Malaysia,,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0130,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0131,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0132,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0133,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0134,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0135,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0137,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0138,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),"Water, irrigation & drought"
+AAI-0139,No,No,On-farm,On-farm,Philippines,Philippines,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0140,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-0142,No,No,Post-harvest,Post-harvest,Southeast Asia (regional),,Livestock & aquaculture monitoring,Other / general
+AAI-0143,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,"Water, irrigation & drought"
+AAI-0145,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0146,Yes,Yes,On-farm,Post-harvest,Indonesia,Indonesia,Smart farm monitoring & control (IoT),"Produce quality, grading & authenticity"
+AAI-0147,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0149,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Smart farm monitoring & control (IoT)
+AAI-0150,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought",Smart farm monitoring & control (IoT)
+AAI-0154,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0155,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Other / general
+AAI-0156,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0158,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0159,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0160,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0161,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0162,Yes,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0165,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0167,No,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0169,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0170,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0174,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0175,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0179,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0181,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0182,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0184,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Smart farm monitoring & control (IoT)
+AAI-0185,No,No,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Smart farm monitoring & control (IoT)
+AAI-0186,No,No,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0190,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0191,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-0192,Yes,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-0193,Yes,No,On-farm,On-farm,Thailand,,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0194,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Other / general
+AAI-0195,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0196,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-0197,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0199,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0200,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0201,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0202,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0203,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0204,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0205,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0209,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0213,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-0214,Yes,Yes,Post-harvest,Post-harvest,Indonesia; Malaysia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0215,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0216,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0218,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0220,Yes,Yes,On-farm,On-farm,Vietnam,,Disease & pest detection,Disease & pest detection
+AAI-0222,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Cambodia; Myanmar; Thailand,"Crop growth, biomass & carbon",Climate & land suitability
+AAI-0224,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0225,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0228,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0229,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Climate & land suitability,Climate & land suitability
+AAI-0231,Yes,Yes,Post-harvest,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Produce quality, grading & authenticity"
+AAI-0232,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Climate & land suitability,"Water, irrigation & drought"
+AAI-0233,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0235,Yes,Yes,On-farm,Post-harvest,Thailand; Timor-Leste,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0236,Yes,Yes,On-farm,Post-harvest,Indonesia,Indonesia,Other / general,Other / general
+AAI-0237,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Myanmar; Thailand; Vietnam,Crop & plantation mapping,Yield & production forecasting
+AAI-0238,Yes,Yes,On-farm,On-farm,Indonesia,,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0239,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity",Other / general
+AAI-0240,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0241,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0243,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Adoption, policy & socio-economic",Other / general
+AAI-0244,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0246,Yes,Yes,Post-harvest,On-farm,Indonesia; Malaysia,,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0247,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-0248,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0250,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0252,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0253,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0254,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0256,Yes,Yes,On-farm,On-farm,Brunei,Brunei,Disease & pest detection,Disease & pest detection
+AAI-0257,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0259,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Livestock & aquaculture monitoring
+AAI-0260,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0261,Yes,Yes,On-farm,On-farm,Philippines,,Disease & pest detection,Disease & pest detection
+AAI-0262,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0263,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0264,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0266,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0267,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Livestock & aquaculture monitoring
+AAI-0268,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Thailand; Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0270,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0271,Yes,Yes,On-farm,On-farm,Malaysia; Thailand,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0275,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Other / general
+AAI-0278,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0279,Yes,Yes,On-farm,On-farm,Philippines,,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0281,No,No,On-farm,Post-harvest,Thailand,Thailand,Other / general,"Adoption, policy & socio-economic"
+AAI-0282,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0284,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Yield & production forecasting,Yield & production forecasting
+AAI-0285,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0287,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0288,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Crop & plantation mapping,Other / general
+AAI-0289,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-0291,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic",Livestock & aquaculture monitoring
+AAI-0293,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0295,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-0298,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0299,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0301,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0302,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Malaysia,"Fruit, tree & plant detection / counting",Disease & pest detection
+AAI-0303,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-0304,Yes,Yes,On-farm,On-farm,Philippines,,Disease & pest detection,Disease & pest detection
+AAI-0307,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0311,Yes,Yes,On-farm,On-farm,Vietnam,,Disease & pest detection,Disease & pest detection
+AAI-0312,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0313,Yes,Yes,On-farm,On-farm,Vietnam,Southeast Asia (regional),Weed detection & management,Weed detection & management
+AAI-0314,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0315,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0316,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0317,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-0318,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0319,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-0320,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Weed detection & management,Weed detection & management
+AAI-0321,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0322,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0323,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Yield & production forecasting,Yield & production forecasting
+AAI-0324,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-0326,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0327,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0328,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0329,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0330,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0332,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Other / general,Yield & production forecasting
+AAI-0334,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0335,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-0336,Yes,Yes,On-farm,Post-harvest,Myanmar; Thailand,,Soil properties & fertility,"Produce quality, grading & authenticity"
+AAI-0337,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,Other / general,"Produce quality, grading & authenticity"
+AAI-0338,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0339,Yes,Yes,On-farm,On-farm,Malaysia,,Disease & pest detection,Disease & pest detection
+AAI-0341,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-0342,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Yield & production forecasting,Yield & production forecasting
+AAI-0343,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),,Disease & pest detection,Disease & pest detection
+AAI-0348,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0349,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Other / general,"Fruit, tree & plant detection / counting"
+AAI-0350,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0351,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0352,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia; Philippines; Thailand,,Disease & pest detection,Disease & pest detection
+AAI-0353,Yes,Yes,Post-harvest,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0355,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0356,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0358,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0359,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0360,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0361,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0362,Yes,Yes,On-farm,On-farm,Cambodia,Cambodia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0365,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-0368,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0369,Yes,Yes,On-farm,On-farm,Brunei,Brunei,Livestock & aquaculture monitoring,Yield & production forecasting
+AAI-0370,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Climate & land suitability,Climate & land suitability
+AAI-0372,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,"Adoption, policy & socio-economic"
+AAI-0373,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0374,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0375,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0381,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0382,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0383,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0385,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Fruit, tree & plant detection / counting","Produce quality, grading & authenticity"
+AAI-0386,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0387,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0390,Yes,Yes,On-farm,Post-harvest,Malaysia,Singapore,Yield & production forecasting,Other / general
+AAI-0395,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Fruit, tree & plant detection / counting"
+AAI-0397,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0398,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0399,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0401,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Weed detection & management,Weed detection & management
+AAI-0404,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0405,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0407,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0408,Yes,Yes,On-farm,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0409,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,Other / general,"Produce quality, grading & authenticity"
+AAI-0410,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Yield & production forecasting
+AAI-0412,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,Other / general
+AAI-0413,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0415,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0416,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0417,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0419,Yes,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0420,Yes,Yes,On-farm,On-farm,Thailand; Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0421,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0422,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0423,Yes,Yes,Post-harvest,Post-harvest,Philippines,Philippines,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0426,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Other / general,Other / general
+AAI-0427,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0428,Yes,No,On-farm,On-farm,Thailand,,Disease & pest detection,Disease & pest detection
+AAI-0429,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0430,No,No,On-farm,On-farm,Southeast Asia (regional),Malaysia; Myanmar; Philippines; Thailand; Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0431,No,No,On-farm,On-farm,Laos,Laos,Yield & production forecasting,Yield & production forecasting
+AAI-0432,No,No,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Yield & production forecasting
+AAI-0433,No,No,On-farm,On-farm,Indonesia; Malaysia; Singapore,Indonesia; Malaysia,Yield & production forecasting,"Adoption, policy & socio-economic"
+AAI-0435,No,No,On-farm,On-farm,Vietnam,Vietnam,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0437,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0440,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0442,Yes,Yes,On-farm,On-farm,Laos,Laos,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0445,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0446,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought",Yield & production forecasting
+AAI-0448,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0450,No,No,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0452,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0453,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0454,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0457,Yes,Yes,On-farm,Post-harvest,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-0458,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Soil properties & fertility
+AAI-0459,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-0460,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0462,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Climate & land suitability
+AAI-0465,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Other / general
+AAI-0466,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0467,No,No,On-farm,On-farm,Vietnam,Vietnam,Climate & land suitability,"Water, irrigation & drought"
+AAI-0468,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-0470,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Other / general
+AAI-0474,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0476,No,No,On-farm,On-farm,Cambodia; Vietnam,Cambodia; Vietnam,Climate & land suitability,Climate & land suitability
+AAI-0477,No,Yes,On-farm,On-farm,Timor-Leste,Timor-Leste,Crop & plantation mapping,Crop & plantation mapping
+AAI-0478,No,No,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Disease & pest detection,Climate & land suitability
+AAI-0482,Yes,Yes,On-farm,On-farm,Malaysia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0483,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,Crop & plantation mapping
+AAI-0484,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Crop & plantation mapping
+AAI-0485,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0486,Yes,Yes,On-farm,Post-harvest,Philippines,Philippines,"Adoption, policy & socio-economic",Other / general
+AAI-0488,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Malaysia; Thailand,Disease & pest detection,Disease & pest detection
+AAI-0489,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0493,No,No,On-farm,On-farm,Malaysia,Malaysia,Climate & land suitability,Climate & land suitability
+AAI-0497,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0502,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0504,No,No,On-farm,On-farm,Singapore,,Crop & plantation mapping,Other / general
+AAI-0508,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0513,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0514,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0516,Yes,Yes,On-farm,On-farm,Malaysia,,Disease & pest detection,Disease & pest detection
+AAI-0518,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Fruit, tree & plant detection / counting","Produce quality, grading & authenticity"
+AAI-0521,No,No,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,"Adoption, policy & socio-economic"
+AAI-0524,No,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Yield & production forecasting
+AAI-0525,No,No,On-farm,On-farm,Thailand,Thailand,Climate & land suitability,Climate & land suitability
+AAI-0527,No,No,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0530,Yes,Yes,On-farm,On-farm,Vietnam,Southeast Asia (regional),"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0531,No,No,On-farm,On-farm,Myanmar,Myanmar,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0532,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0534,No,No,On-farm,On-farm,Philippines,Philippines,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0536,No,No,On-farm,On-farm,Southeast Asia (regional),,Disease & pest detection,Disease & pest detection
+AAI-0539,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0540,Yes,Yes,On-farm,Post-harvest,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0542,No,No,On-farm,On-farm,Cambodia,Cambodia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0543,No,No,On-farm,On-farm,Indonesia,Indonesia,Climate & land suitability,Climate & land suitability
+AAI-0544,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0546,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0547,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic",Other / general
+AAI-0548,No,No,On-farm,On-farm,Cambodia,Cambodia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0551,Yes,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0552,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Soil properties & fertility
+AAI-0555,No,No,On-farm,On-farm,Myanmar,Myanmar,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0556,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0557,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Climate & land suitability,Yield & production forecasting
+AAI-0560,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0561,No,No,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0565,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0569,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0570,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Climate & land suitability,Yield & production forecasting
+AAI-0571,No,No,On-farm,On-farm,Vietnam,Cambodia; Laos; Thailand; Vietnam,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0576,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Disease & pest detection,Disease & pest detection
+AAI-0577,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0579,No,No,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,Soil properties & fertility
+AAI-0580,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0581,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0582,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0584,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0585,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0586,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,"Fruit, tree & plant detection / counting"
+AAI-0587,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0591,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon",Other / general
+AAI-0592,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0593,No,No,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0594,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0595,No,No,On-farm,On-farm,Cambodia,Cambodia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0596,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0597,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0598,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Weed detection & management,Weed detection & management
+AAI-0599,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0601,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0602,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0604,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0605,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Soil properties & fertility
+AAI-0606,No,No,On-farm,On-farm,Vietnam,Cambodia; Vietnam,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0607,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Soil properties & fertility
+AAI-0608,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0609,Yes,Yes,On-farm,On-farm,Cambodia; Vietnam,Cambodia; Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0610,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0611,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0612,No,No,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0613,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0614,No,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0615,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0617,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0618,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0619,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0620,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0622,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0623,Yes,Yes,On-farm,On-farm,Laos; Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0624,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0625,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0626,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Yield & production forecasting
+AAI-0627,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0628,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0629,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0630,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-0631,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0632,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0634,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Vietnam,Crop & plantation mapping,Yield & production forecasting
+AAI-0636,No,No,On-farm,On-farm,Thailand,Thailand,Climate & land suitability,Climate & land suitability
+AAI-0637,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0640,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0641,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Climate & land suitability
+AAI-0642,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0643,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0644,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0645,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0646,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0647,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Weed detection & management,Weed detection & management
+AAI-0648,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0649,No,No,On-farm,On-farm,Southeast Asia (regional),,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0650,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0651,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0653,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0657,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0658,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Yield & production forecasting
+AAI-0659,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0660,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Climate & land suitability
+AAI-0661,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0662,No,No,On-farm,On-farm,Philippines,Philippines,Yield & production forecasting,Climate & land suitability
+AAI-0663,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0665,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-0666,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Weed detection & management,Weed detection & management
+AAI-0668,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-0669,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0670,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-0671,No,No,On-farm,On-farm,Vietnam,Vietnam,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0672,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0673,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0674,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0675,No,No,On-farm,On-farm,Vietnam,Vietnam,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0676,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0677,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-0678,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Climate & land suitability
+AAI-0679,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0680,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0682,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0683,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0684,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0685,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0686,No,No,On-farm,On-farm,Thailand; Vietnam,,"Water, irrigation & drought",Climate & land suitability
+AAI-0687,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting",Disease & pest detection
+AAI-0689,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0690,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0691,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0692,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0693,Yes,Yes,On-farm,On-farm,Vietnam,Cambodia; Laos; Myanmar; Thailand; Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0694,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0695,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-0696,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0697,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0698,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0699,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Crop & plantation mapping
+AAI-0702,No,No,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-0704,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0705,No,No,On-farm,On-farm,Southeast Asia (regional),Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0706,No,No,On-farm,On-farm,Thailand; Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0708,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0710,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-0711,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0712,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0713,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0714,No,No,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Other / general
+AAI-0717,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0718,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0719,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0720,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0724,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0725,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0726,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0727,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0729,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic",Crop & plantation mapping
+AAI-0730,Yes,Yes,On-farm,On-farm,Thailand; Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0731,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0733,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0736,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,"Crop growth, biomass & carbon"
+AAI-0737,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0741,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,"Crop growth, biomass & carbon"
+AAI-0744,Yes,No,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,Crop & plantation mapping
+AAI-0745,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0747,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0748,No,No,On-farm,On-farm,Vietnam,Vietnam,Other / general,"Water, irrigation & drought"
+AAI-0749,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought",Climate & land suitability
+AAI-0750,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Yield & production forecasting
+AAI-0751,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0752,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0756,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0760,No,No,On-farm,On-farm,Indonesia,Indonesia,Other / general,Crop & plantation mapping
+AAI-0762,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0763,No,No,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0764,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0766,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0767,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Yield & production forecasting
+AAI-0768,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0769,No,No,On-farm,On-farm,Indonesia; Vietnam,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0770,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought",Crop & plantation mapping
+AAI-0772,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Soil properties & fertility
+AAI-0773,No,No,On-farm,On-farm,Indonesia,Indonesia,Climate & land suitability,"Water, irrigation & drought"
+AAI-0774,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0775,No,No,On-farm,On-farm,Vietnam,Cambodia; Laos,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0777,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0778,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0779,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0781,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0782,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0783,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0786,Yes,Yes,On-farm,On-farm,Thailand,,Smart farm monitoring & control (IoT),Crop & plantation mapping
+AAI-0787,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0789,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0790,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0791,No,No,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,Crop & plantation mapping
+AAI-0793,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-0795,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0797,No,No,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0798,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Yield & production forecasting
+AAI-0799,No,No,On-farm,On-farm,Myanmar,Myanmar,"Adoption, policy & socio-economic",Crop & plantation mapping
+AAI-0801,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0802,No,No,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Thailand; Vietnam,Livestock & aquaculture monitoring,"Water, irrigation & drought"
+AAI-0803,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought",Climate & land suitability
+AAI-0804,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0805,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0806,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0807,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0812,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0813,No,No,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-0814,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0816,Yes,Yes,On-farm,On-farm,Laos,Laos,Soil properties & fertility,Crop & plantation mapping
+AAI-0817,Yes,Yes,On-farm,On-farm,Indonesia,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0823,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0824,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0825,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0827,No,No,On-farm,On-farm,Vietnam,Cambodia; Laos; Myanmar; Thailand; Vietnam,Climate & land suitability,Crop & plantation mapping
+AAI-0829,Yes,Yes,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,Crop & plantation mapping
+AAI-0830,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0831,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-0832,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0833,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0834,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0835,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0836,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Yield & production forecasting
+AAI-0837,No,No,On-farm,On-farm,Vietnam,Vietnam,Climate & land suitability,Yield & production forecasting
+AAI-0838,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Myanmar; Thailand; Vietnam,Crop & plantation mapping,Other / general
+AAI-0839,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Yield & production forecasting,Yield & production forecasting
+AAI-0840,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0841,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0842,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0843,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0844,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0846,No,No,On-farm,On-farm,Malaysia,Malaysia,Climate & land suitability,Climate & land suitability
+AAI-0848,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,Crop & plantation mapping
+AAI-0849,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0850,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0851,No,No,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0852,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0853,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0856,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0857,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Thailand,Weed detection & management,Weed detection & management
+AAI-0858,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0859,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0860,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0861,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0862,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0863,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon",Yield & production forecasting
+AAI-0865,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0868,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0870,No,No,On-farm,On-farm,Indonesia,Indonesia,Climate & land suitability,Climate & land suitability
+AAI-0871,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0874,No,No,On-farm,On-farm,Myanmar,Myanmar,Yield & production forecasting,Yield & production forecasting
+AAI-0875,No,No,On-farm,On-farm,Cambodia; Indonesia; Malaysia,Cambodia; Indonesia; Malaysia,Disease & pest detection,Climate & land suitability
+AAI-0878,No,No,On-farm,On-farm,Southeast Asia (regional),,Crop & plantation mapping,Crop & plantation mapping
+AAI-0879,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought",Other / general
+AAI-0881,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0882,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-0883,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Myanmar; Thailand; Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0885,No,No,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-0887,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0889,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0890,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0891,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0893,No,No,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-0894,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-0896,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Crop & plantation mapping
+AAI-0897,No,No,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0898,No,No,On-farm,On-farm,Cambodia; Vietnam,Cambodia,Crop & plantation mapping,Yield & production forecasting
+AAI-0899,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0900,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0901,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),,Disease & pest detection,Disease & pest detection
+AAI-0902,Yes,Yes,On-farm,On-farm,Cambodia,Cambodia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0903,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0904,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0905,No,No,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0906,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0907,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0908,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-0909,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0910,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Crop & plantation mapping
+AAI-0911,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Climate & land suitability,Climate & land suitability
+AAI-0912,No,No,On-farm,On-farm,Vietnam,,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0913,No,No,On-farm,On-farm,Southeast Asia (regional),Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0914,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0915,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0916,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Crop & plantation mapping
+AAI-0917,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-0918,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought",Crop & plantation mapping
+AAI-0919,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0920,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0921,No,No,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0922,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0923,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0924,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0925,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0929,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0931,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0933,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0934,No,No,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,Crop & plantation mapping
+AAI-0937,No,Yes,On-farm,On-farm,Southeast Asia (regional),Thailand; Vietnam,Soil properties & fertility,Crop & plantation mapping
+AAI-0938,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia,"Fruit, tree & plant detection / counting",Crop & plantation mapping
+AAI-0939,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-0940,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0942,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-0943,No,No,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Yield & production forecasting
+AAI-0944,No,No,On-farm,On-farm,Thailand; Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0945,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0946,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0948,No,No,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0949,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0950,No,No,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-0951,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,"Adoption, policy & socio-economic"
+AAI-0953,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0954,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0955,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0956,No,No,On-farm,On-farm,Southeast Asia (regional),Cambodia; Laos; Myanmar; Thailand; Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0957,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0958,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0959,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Soil properties & fertility
+AAI-0960,Yes,Yes,On-farm,On-farm,Indonesia; Malaysia,Indonesia; Malaysia,Crop & plantation mapping,"Fruit, tree & plant detection / counting"
+AAI-0962,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0963,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0964,No,No,On-farm,On-farm,Myanmar,Myanmar,Soil properties & fertility,"Water, irrigation & drought"
+AAI-0965,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0966,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-0967,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0968,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0969,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-0970,No,Yes,On-farm,On-farm,Cambodia,Cambodia,Yield & production forecasting,Yield & production forecasting
+AAI-0971,No,Yes,On-farm,On-farm,Philippines,Southeast Asia (regional),Crop & plantation mapping,Yield & production forecasting
+AAI-0972,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Other / general,"Fruit, tree & plant detection / counting"
+AAI-0973,No,No,On-farm,On-farm,Indonesia,Indonesia,Other / general,"Fruit, tree & plant detection / counting"
+AAI-0975,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0976,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0977,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-0978,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-0979,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Climate & land suitability
+AAI-0980,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-0982,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-0983,No,No,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-0985,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-0986,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,"Crop growth, biomass & carbon"
+AAI-0987,No,No,On-farm,On-farm,Myanmar,Myanmar,"Adoption, policy & socio-economic",Other / general
+AAI-0988,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-0989,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0990,No,No,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0991,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-0992,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0993,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-0994,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0995,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-0999,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1000,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-1001,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought",Other / general
+AAI-1002,No,No,On-farm,On-farm,Laos,Laos,Crop & plantation mapping,Crop & plantation mapping
+AAI-1003,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1004,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1005,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1006,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1007,No,No,On-farm,On-farm,Vietnam,Vietnam,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1008,No,No,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-1009,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1010,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1011,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought",Yield & production forecasting
+AAI-1012,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Crop & plantation mapping
+AAI-1014,No,No,On-farm,On-farm,Laos,Laos,Climate & land suitability,Crop & plantation mapping
+AAI-1015,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-1016,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting",Crop & plantation mapping
+AAI-1018,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1020,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1021,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1022,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1023,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Crop & plantation mapping
+AAI-1024,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-1025,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1026,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Yield & production forecasting,Crop & plantation mapping
+AAI-1027,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia; Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1028,No,No,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1029,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1030,No,No,On-farm,On-farm,Indonesia; Malaysia; Thailand,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1031,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-1032,No,No,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Water, irrigation & drought"
+AAI-1033,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1034,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1035,No,No,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-1036,No,No,On-farm,On-farm,Cambodia,Cambodia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1037,No,No,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1038,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Climate & land suitability
+AAI-1039,No,No,On-farm,On-farm,Indonesia,Indonesia,Climate & land suitability,Yield & production forecasting
+AAI-1040,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1041,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1043,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Crop & plantation mapping,Crop & plantation mapping
+AAI-1044,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1045,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1046,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Water, irrigation & drought"
+AAI-1047,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1048,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1049,No,No,On-farm,On-farm,Laos,Laos,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1051,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1052,No,No,On-farm,On-farm,Southeast Asia (regional),Cambodia; Philippines; Thailand; Vietnam,Yield & production forecasting,Yield & production forecasting
+AAI-1054,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Soil properties & fertility,Soil properties & fertility
+AAI-1056,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-1057,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Fruit, tree & plant detection / counting"
+AAI-1059,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1060,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1064,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Other / general
+AAI-1066,No,No,On-farm,On-farm,Malaysia,,Robotics & mechanisation,Robotics & mechanisation
+AAI-1067,Yes,Yes,On-farm,On-farm,Thailand,,Robotics & mechanisation,Robotics & mechanisation
+AAI-1068,Yes,Yes,On-farm,On-farm,Myanmar,Myanmar,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1071,No,No,On-farm,On-farm,Vietnam,Vietnam,Robotics & mechanisation,"Adoption, policy & socio-economic"
+AAI-1072,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic",Smart farm monitoring & control (IoT)
+AAI-1073,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic",Other / general
+AAI-1078,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Robotics & mechanisation,Robotics & mechanisation
+AAI-1079,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Soil properties & fertility
+AAI-1080,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Robotics & mechanisation,Robotics & mechanisation
+AAI-1081,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1083,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-1084,No,No,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Robotics & mechanisation
+AAI-1085,No,No,On-farm,On-farm,Singapore,,Soil properties & fertility,Soil properties & fertility
+AAI-1089,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,"Fruit, tree & plant detection / counting"
+AAI-1091,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1092,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-1093,No,No,On-farm,On-farm,Philippines,Philippines,Robotics & mechanisation,Crop & plantation mapping
+AAI-1094,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1096,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,Crop & plantation mapping
+AAI-1100,No,No,On-farm,On-farm,Indonesia,Southeast Asia (regional),Livestock & aquaculture monitoring,Crop & plantation mapping
+AAI-1102,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Yield & production forecasting
+AAI-1105,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1108,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Robotics & mechanisation
+AAI-1110,No,No,On-farm,On-farm,Southeast Asia (regional),,Robotics & mechanisation,Robotics & mechanisation
+AAI-1111,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,"Produce quality, grading & authenticity"
+AAI-1112,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1113,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1114,No,No,On-farm,On-farm,Thailand,,Robotics & mechanisation,Robotics & mechanisation
+AAI-1115,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1116,No,Yes,On-farm,On-farm,Thailand,Thailand,"Fruit, tree & plant detection / counting",Robotics & mechanisation
+AAI-1117,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1118,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1125,No,No,On-farm,On-farm,Southeast Asia (regional),Southeast Asia (regional),"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-1127,No,No,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-1128,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-1130,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1131,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1132,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1133,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1134,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1135,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1136,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1137,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),"Water, irrigation & drought"
+AAI-1138,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),Disease & pest detection
+AAI-1139,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1140,No,No,On-farm,On-farm,Singapore,Singapore,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1141,No,No,On-farm,On-farm,Singapore,,"Water, irrigation & drought",Smart farm monitoring & control (IoT)
+AAI-1142,No,No,On-farm,On-farm,Singapore,Singapore,Other / general,"Crop growth, biomass & carbon"
+AAI-1143,Yes,Yes,On-farm,On-farm,Singapore,Singapore,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1144,No,No,On-farm,On-farm,Singapore,Singapore,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1145,No,No,On-farm,On-farm,Singapore,Singapore,"Produce quality, grading & authenticity",Soil properties & fertility
+AAI-1146,No,No,On-farm,On-farm,Singapore,,Yield & production forecasting,"Crop growth, biomass & carbon"
+AAI-1147,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Robotics & mechanisation,Robotics & mechanisation
+AAI-1148,No,No,On-farm,On-farm,Singapore,Singapore,Other / general,Other / general
+AAI-1149,No,No,On-farm,On-farm,Singapore,Singapore,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1150,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Disease & pest detection,Disease & pest detection
+AAI-1151,No,No,On-farm,On-farm,Singapore,Singapore,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1152,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1153,No,No,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1154,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1155,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1156,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1157,No,No,On-farm,On-farm,Singapore,Singapore,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1158,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1159,Yes,Yes,On-farm,On-farm,Indonesia,,"Crop growth, biomass & carbon",Climate & land suitability
+AAI-1160,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Robotics & mechanisation
+AAI-1161,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1162,Yes,Yes,On-farm,On-farm,Malaysia,,Robotics & mechanisation,Robotics & mechanisation
+AAI-1163,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1164,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,Crop & plantation mapping,Robotics & mechanisation
+AAI-1165,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1166,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1167,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1168,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1169,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Other / general
+AAI-1170,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1171,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1172,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1173,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,Other / general,"Produce quality, grading & authenticity"
+AAI-1174,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,Other / general,"Produce quality, grading & authenticity"
+AAI-1175,Yes,Yes,Post-harvest,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1176,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1178,Yes,Yes,Post-harvest,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1179,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-1180,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1181,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1182,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1183,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1184,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1185,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1187,No,No,On-farm,On-farm,Indonesia,Indonesia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1188,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-1189,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1190,No,No,Post-harvest,Post-harvest,Indonesia,,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1191,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1192,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1193,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Crop growth, biomass & carbon"
+AAI-1194,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Soil properties & fertility
+AAI-1196,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1197,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1198,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1199,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Disease & pest detection
+AAI-1200,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,Other / general
+AAI-1201,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1202,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1203,No,No,On-farm,On-farm,Indonesia,,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1204,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1205,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-1206,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought",Climate & land suitability
+AAI-1207,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1209,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1210,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1211,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Other / general
+AAI-1212,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1213,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-1214,No,Yes,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1215,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1216,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1217,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1218,No,No,On-farm,On-farm,Malaysia,,Other / general,Other / general
+AAI-1219,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1221,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1222,Yes,Yes,On-farm,On-farm,Malaysia,,Soil properties & fertility,Soil properties & fertility
+AAI-1223,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1224,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1225,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1227,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1228,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-1229,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1230,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1231,Yes,Yes,On-farm,On-farm,Malaysia,,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1232,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1233,No,No,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-1234,No,No,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-1235,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon",Soil properties & fertility
+AAI-1236,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Other / general
+AAI-1237,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1238,Yes,No,On-farm,On-farm,Malaysia,,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1239,Yes,No,On-farm,On-farm,Malaysia,,Soil properties & fertility,Soil properties & fertility
+AAI-1240,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1241,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1242,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1243,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Disease & pest detection
+AAI-1244,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1245,No,No,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-1246,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1248,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1249,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1251,Yes,Yes,On-farm,On-farm,Malaysia,,Other / general,Other / general
+AAI-1252,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1253,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1254,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Produce quality, grading & authenticity",Livestock & aquaculture monitoring
+AAI-1255,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1256,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1257,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Other / general
+AAI-1258,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity",Other / general
+AAI-1259,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon",Climate & land suitability
+AAI-1260,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1261,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1262,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,"Crop growth, biomass & carbon"
+AAI-1263,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1264,Yes,Yes,On-farm,On-farm,Indonesia,,Disease & pest detection,Disease & pest detection
+AAI-1265,Yes,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1266,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1267,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Crop growth, biomass & carbon"
+AAI-1268,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,"Fruit, tree & plant detection / counting"
+AAI-1269,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1270,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1271,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1272,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1274,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1275,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-1276,Yes,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1277,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1278,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1279,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1280,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1281,No,No,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Other / general
+AAI-1282,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,Other / general,"Produce quality, grading & authenticity"
+AAI-1283,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought",Crop & plantation mapping
+AAI-1284,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Yield & production forecasting
+AAI-1285,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-1286,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1287,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1288,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting",Robotics & mechanisation
+AAI-1289,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1290,No,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1291,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1292,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought",Crop & plantation mapping
+AAI-1293,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1294,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1295,No,No,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-1297,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1298,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1299,No,No,On-farm,On-farm,Malaysia,,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1300,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1303,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1304,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1305,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Other / general
+AAI-1306,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1307,No,No,On-farm,On-farm,Malaysia,Malaysia,Weed detection & management,Weed detection & management
+AAI-1308,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought",Climate & land suitability
+AAI-1309,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1310,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1311,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,Other / general,"Produce quality, grading & authenticity"
+AAI-1313,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1314,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,Soil properties & fertility,"Produce quality, grading & authenticity"
+AAI-1316,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1317,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1318,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1319,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting",Yield & production forecasting
+AAI-1320,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1321,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1322,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Other / general
+AAI-1323,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-1324,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1325,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1326,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1327,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1328,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1330,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1331,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1332,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1333,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1334,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1335,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1336,No,No,On-farm,On-farm,Malaysia,,Robotics & mechanisation,Robotics & mechanisation
+AAI-1338,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Robotics & mechanisation
+AAI-1339,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Produce quality, grading & authenticity"
+AAI-1340,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1341,No,No,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Yield & production forecasting
+AAI-1342,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1343,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1344,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1345,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Fruit, tree & plant detection / counting",Crop & plantation mapping
+AAI-1346,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1347,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Soil properties & fertility
+AAI-1348,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1349,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1350,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Produce quality, grading & authenticity"
+AAI-1351,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1352,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1353,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Fruit, tree & plant detection / counting",Disease & pest detection
+AAI-1354,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1355,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1356,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1357,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1358,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1359,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1360,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,"Water, irrigation & drought",Other / general
+AAI-1361,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Disease & pest detection
+AAI-1362,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1363,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity",Yield & production forecasting
+AAI-1364,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1365,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon",Robotics & mechanisation
+AAI-1366,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1367,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1369,Yes,Yes,On-farm,Post-harvest,Thailand,Indonesia; Malaysia; Thailand,Other / general,Other / general
+AAI-1370,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1372,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1373,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1374,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Fruit, tree & plant detection / counting",Other / general
+AAI-1375,No,No,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1376,No,No,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Robotics & mechanisation
+AAI-1377,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Smart farm monitoring & control (IoT)
+AAI-1378,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1379,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-1380,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Disease & pest detection,"Produce quality, grading & authenticity"
+AAI-1381,Yes,Yes,On-farm,On-farm,Thailand,,Disease & pest detection,Livestock & aquaculture monitoring
+AAI-1382,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1383,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1384,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1385,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1386,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1387,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity",Livestock & aquaculture monitoring
+AAI-1388,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1389,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1390,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1391,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1392,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1393,Yes,Yes,Post-harvest,Post-harvest,Thailand,,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1394,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1396,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1397,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1398,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Crop growth, biomass & carbon",Soil properties & fertility
+AAI-1400,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Other / general,"Produce quality, grading & authenticity"
+AAI-1401,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1402,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Soil properties & fertility
+AAI-1403,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1404,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1405,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1407,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1409,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Livestock & aquaculture monitoring
+AAI-1411,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1413,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1414,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-1415,No,No,On-farm,On-farm,Vietnam,Vietnam,Robotics & mechanisation,Robotics & mechanisation
+AAI-1416,No,No,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Other / general
+AAI-1417,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity",Other / general
+AAI-1418,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,"Crop growth, biomass & carbon"
+AAI-1420,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1421,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Smart farm monitoring & control (IoT)
+AAI-1422,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1423,Yes,Yes,On-farm,On-farm,Indonesia,Malaysia,Smart farm monitoring & control (IoT),Robotics & mechanisation
+AAI-1424,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1425,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1426,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,"Crop growth, biomass & carbon"
+AAI-1427,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Other / general
+AAI-1428,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1429,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1430,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1432,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1433,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1434,No,No,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon",Disease & pest detection
+AAI-1435,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Crop growth, biomass & carbon",Smart farm monitoring & control (IoT)
+AAI-1436,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,Other / general,"Produce quality, grading & authenticity"
+AAI-1437,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity",Other / general
+AAI-1438,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1439,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1440,No,No,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-1441,Yes,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1442,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1443,Yes,Yes,On-farm,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1444,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-1445,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1446,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Other / general
+AAI-1447,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Smart farm monitoring & control (IoT)
+AAI-1448,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1449,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1450,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1452,No,No,On-farm,On-farm,Indonesia,Indonesia,"Adoption, policy & socio-economic",Smart farm monitoring & control (IoT)
+AAI-1453,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1454,Yes,No,On-farm,Post-harvest,Indonesia,Indonesia,Yield & production forecasting,"Produce quality, grading & authenticity"
+AAI-1455,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1456,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1457,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1458,No,No,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1459,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1460,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1461,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,Other / general,"Produce quality, grading & authenticity"
+AAI-1462,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1463,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Other / general
+AAI-1465,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1466,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1467,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Other / general
+AAI-1468,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1469,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Livestock & aquaculture monitoring
+AAI-1470,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Smart farm monitoring & control (IoT)
+AAI-1471,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1472,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1473,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1474,No,No,On-farm,On-farm,Singapore,Singapore,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1475,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1476,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1477,No,No,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1478,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Other / general
+AAI-1479,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Weed detection & management,Weed detection & management
+AAI-1480,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1481,No,No,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1482,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Produce quality, grading & authenticity"
+AAI-1483,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1484,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Other / general
+AAI-1485,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1486,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Robotics & mechanisation
+AAI-1487,No,No,Post-harvest,Post-harvest,Thailand,Thailand,Smart farm monitoring & control (IoT),"Produce quality, grading & authenticity"
+AAI-1488,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1489,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1490,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1491,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1492,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1493,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1494,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-1495,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1496,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1497,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1498,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1499,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1500,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1501,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Yield & production forecasting
+AAI-1502,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1503,No,No,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1504,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1505,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1506,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1507,No,No,On-farm,On-farm,Brunei,Brunei,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1508,No,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1510,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1512,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1513,No,No,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Smart farm monitoring & control (IoT)
+AAI-1514,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Livestock & aquaculture monitoring
+AAI-1515,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1516,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Disease & pest detection
+AAI-1517,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1518,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1519,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1520,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1521,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1522,No,No,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-1523,Yes,Yes,On-farm,Post-harvest,Philippines,Philippines,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1524,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Soil properties & fertility,Soil properties & fertility
+AAI-1525,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Robotics & mechanisation,Smart farm monitoring & control (IoT)
+AAI-1526,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1527,No,No,On-farm,On-farm,Philippines,Philippines,Smart farm monitoring & control (IoT),Other / general
+AAI-1528,No,Yes,On-farm,On-farm,Philippines,Philippines,Smart farm monitoring & control (IoT),"Fruit, tree & plant detection / counting"
+AAI-1529,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1530,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1531,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1532,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1533,Yes,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1534,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1535,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1536,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Adoption, policy & socio-economic","Adoption, policy & socio-economic"
+AAI-1537,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1538,No,No,On-farm,On-farm,Malaysia,Malaysia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1539,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1540,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1541,No,No,On-farm,On-farm,Malaysia,Malaysia,Soil properties & fertility,Soil properties & fertility
+AAI-1542,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1543,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1544,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1545,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1546,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1547,No,No,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1548,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1551,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1552,No,No,On-farm,On-farm,Malaysia,Malaysia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1553,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Weed detection & management,Weed detection & management
+AAI-1554,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-1555,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1556,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1557,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1558,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1559,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1560,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought",Livestock & aquaculture monitoring
+AAI-1561,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1562,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1563,No,No,On-farm,On-farm,Malaysia,Malaysia,Other / general,Other / general
+AAI-1564,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Robotics & mechanisation
+AAI-1565,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1566,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1567,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1568,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,Other / general,"Produce quality, grading & authenticity"
+AAI-1570,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1571,No,No,On-farm,On-farm,Malaysia,Malaysia,Yield & production forecasting,Yield & production forecasting
+AAI-1572,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1573,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1574,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1575,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Disease & pest detection,Disease & pest detection
+AAI-1576,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1577,Yes,Yes,On-farm,Post-harvest,Malaysia,Malaysia,Soil properties & fertility,Other / general
+AAI-1578,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Other / general,Robotics & mechanisation
+AAI-1579,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1580,No,No,On-farm,Post-harvest,Malaysia,Malaysia,Smart farm monitoring & control (IoT),"Produce quality, grading & authenticity"
+AAI-1581,No,No,On-farm,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1582,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,Other / general,"Produce quality, grading & authenticity"
+AAI-1583,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1584,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Other / general
+AAI-1585,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1586,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1587,Yes,Yes,On-farm,Post-harvest,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1588,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Livestock & aquaculture monitoring
+AAI-1589,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic",Livestock & aquaculture monitoring
+AAI-1590,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-1591,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1592,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1593,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Yield & production forecasting
+AAI-1594,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Livestock & aquaculture monitoring
+AAI-1595,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1596,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Smart farm monitoring & control (IoT)
+AAI-1597,No,No,On-farm,On-farm,Thailand,Thailand,Weed detection & management,Weed detection & management
+AAI-1598,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1599,Yes,No,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1600,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Livestock & aquaculture monitoring
+AAI-1601,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,Yield & production forecasting
+AAI-1602,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1603,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic","Crop growth, biomass & carbon"
+AAI-1604,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1605,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,Other / general
+AAI-1608,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Livestock & aquaculture monitoring
+AAI-1609,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1610,No,No,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1611,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1612,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1613,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1614,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1615,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1616,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1617,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1618,No,No,On-farm,On-farm,Thailand,Thailand,"Adoption, policy & socio-economic",Smart farm monitoring & control (IoT)
+AAI-1619,No,No,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1620,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1621,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Weed detection & management,"Fruit, tree & plant detection / counting"
+AAI-1622,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1623,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1624,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1625,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Yield & production forecasting
+AAI-1626,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity",Livestock & aquaculture monitoring
+AAI-1627,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1628,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1629,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Soil properties & fertility,Soil properties & fertility
+AAI-1630,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1631,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Disease & pest detection,"Produce quality, grading & authenticity"
+AAI-1632,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Other / general
+AAI-1633,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Crop growth, biomass & carbon"
+AAI-1634,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1635,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1636,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1637,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Other / general,"Produce quality, grading & authenticity"
+AAI-1638,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,Livestock & aquaculture monitoring,"Produce quality, grading & authenticity"
+AAI-1639,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1640,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1641,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1642,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1643,No,Yes,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1644,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought",Smart farm monitoring & control (IoT)
+AAI-1645,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Livestock & aquaculture monitoring
+AAI-1646,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1647,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Disease & pest detection
+AAI-1648,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Other / general,Robotics & mechanisation
+AAI-1649,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Crop & plantation mapping,Livestock & aquaculture monitoring
+AAI-1650,No,No,On-farm,On-farm,Thailand,Thailand,Other / general,Other / general
+AAI-1651,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1652,No,No,On-farm,Post-harvest,Thailand,Thailand,Other / general,Robotics & mechanisation
+AAI-1653,No,No,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Robotics & mechanisation
+AAI-1654,No,No,On-farm,On-farm,Thailand,Thailand,Robotics & mechanisation,Robotics & mechanisation
+AAI-1655,No,No,On-farm,On-farm,Thailand,Thailand,Smart farm monitoring & control (IoT),Disease & pest detection
+AAI-1656,No,No,On-farm,On-farm,Thailand,Thailand,Yield & production forecasting,"Produce quality, grading & authenticity"
+AAI-1657,No,No,On-farm,On-farm,Thailand,Thailand,Weed detection & management,Weed detection & management
+AAI-1658,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1659,No,No,On-farm,On-farm,Thailand,Thailand,Disease & pest detection,Disease & pest detection
+AAI-1660,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1661,No,No,On-farm,Post-harvest,Thailand,Thailand,"Fruit, tree & plant detection / counting","Crop growth, biomass & carbon"
+AAI-1662,Yes,Yes,On-farm,On-farm,Thailand,Thailand,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1663,No,No,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1664,No,No,On-farm,On-farm,Thailand,Thailand,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1665,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-1666,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1667,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Other / general,"Produce quality, grading & authenticity"
+AAI-1671,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Produce quality, grading & authenticity",Crop & plantation mapping
+AAI-1672,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Fruit, tree & plant detection / counting",Other / general
+AAI-1673,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1674,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Indonesia; Vietnam,Disease & pest detection,Disease & pest detection
+AAI-1675,Yes,Yes,On-farm,On-farm,Southeast Asia (regional),Vietnam,Crop & plantation mapping,Crop & plantation mapping
+AAI-1676,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,Crop & plantation mapping,"Produce quality, grading & authenticity"
+AAI-1677,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),"Fruit, tree & plant detection / counting"
+AAI-1678,No,No,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1679,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1680,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought",Other / general
+AAI-1681,No,No,On-farm,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1682,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Yield & production forecasting,"Produce quality, grading & authenticity"
+AAI-1683,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1684,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1685,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-1686,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1687,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Disease & pest detection,Disease & pest detection
+AAI-1688,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1689,Yes,Yes,On-farm,On-farm,Vietnam,,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1690,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1691,Yes,Yes,On-farm,On-farm,Vietnam,Vietnam,"Fruit, tree & plant detection / counting","Fruit, tree & plant detection / counting"
+AAI-1692,Yes,Yes,Post-harvest,On-farm,Vietnam,Vietnam,Livestock & aquaculture monitoring,"Produce quality, grading & authenticity"
+AAI-1693,No,No,On-farm,On-farm,Vietnam,Vietnam,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1694,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,Robotics & mechanisation,"Produce quality, grading & authenticity"
+AAI-1695,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1696,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1697,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1698,No,No,On-farm,On-farm,Indonesia,Indonesia,Robotics & mechanisation,Robotics & mechanisation
+AAI-1699,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1700,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1701,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1702,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1703,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1704,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Yield & production forecasting
+AAI-1705,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1706,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,"Crop growth, biomass & carbon"
+AAI-1707,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1708,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,Soil properties & fertility,"Produce quality, grading & authenticity"
+AAI-1709,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1710,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,Soil properties & fertility
+AAI-1711,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1715,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Crop & plantation mapping
+AAI-1716,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1717,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1718,No,No,On-farm,On-farm,Indonesia,,Smart farm monitoring & control (IoT),Other / general
+AAI-1719,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-1720,No,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1721,No,No,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1722,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1723,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Crop growth, biomass & carbon"
+AAI-1724,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1725,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1726,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1727,No,No,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1728,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1729,No,No,On-farm,On-farm,Malaysia,Malaysia,Smart farm monitoring & control (IoT),Livestock & aquaculture monitoring
+AAI-1730,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Soil properties & fertility
+AAI-1731,No,No,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1732,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1733,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1734,No,No,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1735,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1736,Yes,Yes,On-farm,On-farm,Indonesia,,Soil properties & fertility,Smart farm monitoring & control (IoT)
+AAI-1737,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1738,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Crop & plantation mapping,Crop & plantation mapping
+AAI-1739,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,Yield & production forecasting
+AAI-1740,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Disease & pest detection
+AAI-1741,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1742,No,No,On-farm,On-farm,Indonesia,Indonesia,Livestock & aquaculture monitoring,Robotics & mechanisation
+AAI-1743,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Yield & production forecasting,"Water, irrigation & drought"
+AAI-1744,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1745,No,No,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1746,Yes,Yes,On-farm,On-farm,Malaysia,Malaysia,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1747,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1748,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1749,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Soil properties & fertility,Soil properties & fertility
+AAI-1750,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,Yield & production forecasting
+AAI-1751,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Other / general,Other / general
+AAI-1752,Yes,Yes,On-farm,On-farm,Thailand,Thailand,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1753,Yes,Yes,On-farm,On-farm,Indonesia,Indonesia,Disease & pest detection,Disease & pest detection
+AAI-1754,Yes,Yes,Post-harvest,Post-harvest,Philippines,,Disease & pest detection,Other / general
+AAI-1755,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Produce quality, grading & authenticity","Water, irrigation & drought"
+AAI-1756,Yes,No,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,"Water, irrigation & drought"
+AAI-1757,Yes,Yes,On-farm,Post-harvest,Philippines,Philippines,Yield & production forecasting,"Produce quality, grading & authenticity"
+AAI-1758,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Disease & pest detection,Disease & pest detection
+AAI-1759,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,"Crop growth, biomass & carbon"
+AAI-1760,No,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1761,No,No,On-farm,On-farm,Philippines,Philippines,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1762,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Crop growth, biomass & carbon"
+AAI-1763,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Smart farm monitoring & control (IoT),Smart farm monitoring & control (IoT)
+AAI-1764,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1765,No,No,On-farm,On-farm,Philippines,Philippines,"Water, irrigation & drought","Water, irrigation & drought"
+AAI-1766,No,No,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1767,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,Soil properties & fertility
+AAI-1768,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1769,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1770,Yes,Yes,On-farm,Post-harvest,Philippines,Philippines,Soil properties & fertility,"Produce quality, grading & authenticity"
+AAI-1771,No,No,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1772,No,No,On-farm,On-farm,Philippines,Philippines,Soil properties & fertility,"Crop growth, biomass & carbon"
+AAI-1773,Yes,Yes,On-farm,On-farm,Philippines,Philippines,"Fruit, tree & plant detection / counting",Disease & pest detection
+AAI-1774,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1775,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,"Crop growth, biomass & carbon"
+AAI-1776,No,No,On-farm,On-farm,Philippines,Philippines,Crop & plantation mapping,"Water, irrigation & drought"
+AAI-1777,Yes,Yes,On-farm,On-farm,Philippines,Philippines,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1778,No,No,On-farm,On-farm,Singapore,Singapore,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1779,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Disease & pest detection,Disease & pest detection
+AAI-1780,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),Soil properties & fertility
+AAI-1781,Yes,Yes,On-farm,On-farm,Singapore,Singapore,Yield & production forecasting,Yield & production forecasting
+AAI-1782,No,No,Post-harvest,On-farm,Singapore,Singapore,Yield & production forecasting,Other / general
+AAI-1783,No,No,On-farm,On-farm,Singapore,Singapore,Smart farm monitoring & control (IoT),"Crop growth, biomass & carbon"
+AAI-1784,Yes,No,On-farm,On-farm,Singapore,Singapore,Yield & production forecasting,Yield & production forecasting
+AAI-1785,No,No,On-farm,On-farm,Brunei,Brunei,"Crop growth, biomass & carbon","Crop growth, biomass & carbon"
+AAI-1786,Yes,Yes,On-farm,On-farm,Brunei,Brunei,Livestock & aquaculture monitoring,Livestock & aquaculture monitoring
+AAI-1787,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1788,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1789,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1790,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1791,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1792,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1793,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1794,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1795,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1796,Yes,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1797,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1798,Yes,No,Post-harvest,Post-harvest,Thailand,Thailand,Smart farm monitoring & control (IoT),"Produce quality, grading & authenticity"
+AAI-1799,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1800,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1801,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1802,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1803,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1804,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1805,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1806,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,Smart farm monitoring & control (IoT),Other / general
+AAI-1807,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1808,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1809,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1810,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1811,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1812,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1813,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1814,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1815,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1816,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1817,No,No,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1818,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1819,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1820,No,No,Post-harvest,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1821,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1822,Yes,Yes,Post-harvest,Post-harvest,Indonesia,,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1823,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1824,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1825,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1826,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1827,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1828,No,No,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1829,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1830,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1831,No,No,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1832,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1833,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1834,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1835,No,No,Post-harvest,Post-harvest,Myanmar,Myanmar,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1836,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1839,No,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1840,No,No,Post-harvest,Post-harvest,Myanmar,Myanmar,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1841,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1842,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1843,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1844,No,No,Post-harvest,Post-harvest,Singapore,Singapore,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1845,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1846,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1847,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1848,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1849,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1850,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1851,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1852,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1853,No,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1854,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1855,No,No,On-farm,On-farm,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1856,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1857,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1858,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1859,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1860,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1861,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1862,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1863,No,No,On-farm,On-farm,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1864,No,No,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1865,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1866,No,No,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1867,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1868,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1869,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1870,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1871,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity",Other / general
+AAI-1872,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1873,No,No,On-farm,On-farm,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1874,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1875,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1876,No,No,Post-harvest,Post-harvest,Cambodia,Cambodia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1877,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity",Other / general
+AAI-1878,Yes,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1879,Yes,Yes,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1880,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1881,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1882,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1883,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1884,No,No,On-farm,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1885,Yes,Yes,Post-harvest,Post-harvest,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1886,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1887,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1888,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1889,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1890,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1891,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1892,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1893,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1894,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1895,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1896,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1897,Yes,Yes,Post-harvest,On-farm,Vietnam,Vietnam,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1898,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1899,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1900,No,No,Post-harvest,Post-harvest,Philippines,Philippines,"Produce quality, grading & authenticity",Disease & pest detection
+AAI-1901,No,No,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1902,No,No,Post-harvest,Post-harvest,Malaysia,Malaysia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1903,Yes,Yes,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1904,No,Yes,Post-harvest,Post-harvest,Thailand,Thailand,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"
+AAI-1905,No,No,Post-harvest,Post-harvest,Indonesia,Indonesia,"Produce quality, grading & authenticity","Produce quality, grading & authenticity"

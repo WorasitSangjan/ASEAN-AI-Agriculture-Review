@@ -63,6 +63,8 @@ RES = [("included","SEA_AI_database.csv","Included studies (ASEAN, agriculture, 
        ("log-cab-abstracts","search_logs/SEA_AI_cab_abstracts_results.csv","CAB Abstracts search log (Nov 2026)",None),
        ("log-wos","search_logs/SEA_AI_wos_results.csv","Web of Science Core Collection search log (Nov 2026)",None),
        ("log-ieee","search_logs/SEA_AI_ieee_results.csv","IEEE Xplore search log (Nov 2026)",None),
+       ("log-wos-author","search_logs/SEA_AI_wos_author_results.csv","Decisions for the Web of Science author-country search (Dec 2026)",None),
+       ("log-wos-postharvest","search_logs/SEA_AI_wos_postharvest_results.csv","Decisions for the Web of Science post-harvest search (Dec 2026)",None),
        ("log-wos-author-rescreen","search_logs/SEA_AI_wos_author_rescreen_results.csv","Decisions for records first skipped in the Web of Science author-country search (Dec 2026)",None)]
 res=[]
 for name,f,desc,pk in RES:
