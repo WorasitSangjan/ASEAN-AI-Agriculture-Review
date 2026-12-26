@@ -21,7 +21,7 @@ The code and instructions used to build the database, in order. The stages match
 
 | Task | Code | Language model (Claude) | Person |
 |---|---|---|---|
-| Search | OpenAlex | | Other databases, on their websites |
+| Search | OpenAlex | Helped run the searches | Signed in to and searched the other databases, on their websites |
 | Remove duplicates | Yes | | |
 | Screen: place-name searches | First filter | Reviewed the titles that passed | Set the rules |
 | Screen: author-country search | | All titles and abstracts | Set the rules |
