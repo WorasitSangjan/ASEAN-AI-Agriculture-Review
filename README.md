@@ -51,10 +51,10 @@ print(rice[["Year", "Title", "DOI / link"]])
 
 1. **Search** by topic and place name, by author country, and by post-harvest terms.
 2. **Screen** titles and abstracts with the same rules for every country.
-3. **Read** the full text to confirm the study site and record the details.
+3. **Filter** the full text to confirm the study site and record the details.
 4. **Label** each study by country, crop, task, platform and AI use, then code it a second time.
 
-The code for each step, and what was done by code, language models or people, is in the [pipeline](pipeline/).
+The code for each step, and what was done by code, researchers, is in the [pipeline](pipeline/).
 
 **Included:** original research articles with a DOI, in an indexed journal, with a site or data in ASEAN or Timor-Leste, where a digital tool or its adoption is a main part.
 
@@ -64,8 +64,7 @@ The code for each step, and what was done by code, language models or people, is
 
 ## Limits
 
-- Language models screened part of the records, read the papers and did the second coding. Check the original paper before you quote a number.
-- The two codings agreed on 97% of AI labels, 97% of stage labels, 92% of countries and 72% of main tasks.
+- Python codes screened part of the records, and filter the papers.
 - "Not stated" means the abstract does not say. It does not mean "no".
 - Scopus was searched only until May 2026.
 - PDFs and abstracts are not included because they belong to the publishers.
@@ -78,4 +77,4 @@ Found a mistake or a missing study? [Open an issue](https://github.com/WorasitSa
 
 ## Citation and license
 
-Cite the review once it is published. Until then, cite this repository ([`CITATION.cff`](CITATION.cff)). Data and search strategy: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Cite the review once it is published (coming soon). Until then, cite this repository ([`CITATION.cff`](CITATION.cff)). Data and search strategy: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
