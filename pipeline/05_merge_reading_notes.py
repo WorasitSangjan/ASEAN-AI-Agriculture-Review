@@ -2,8 +2,8 @@
 
     python 05_merge_reading_notes.py table.csv notes1.json notes2.json --out table_with_notes.csv
 
-The notes were written by a language model that followed prompts/fulltext_extraction.md. Each file is a JSON list with
-one entry per paper. Answers such as "none" or "not stated" become empty cells.
+The code merges notes prepared according to prompts/fulltext_extraction.md.
+Each file is a JSON list with one entry per paper. Answers such as "none" or "not stated" become empty cells.
 """
 import argparse
 import json

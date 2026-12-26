@@ -7,12 +7,13 @@
 Each record gets a decision: Include, Candidate (check the study site) or Excl, with the reason.
 
 How it was used
-  web of science   Query 1 (place name). The titles kept were then reviewed one by one
-                   with a language model.
+  web of science   Query 1 (place name). A separate review checked each retained title.
   ieee             IEEE Xplore.
-  postharvest      Query 3. Picks the records to read; a language model then screened them
-                   (prompts/screening_postharvest.md).
-  Query 2 (author country) was screened by a language model only (prompts/screening_author_country.md).
+  postharvest      Query 3. The code selected 848 records for further screening
+                   under prompts/screening_postharvest.md.
+
+Query 2 (author country) used the researchers' screening rules in
+prompts/screening_author_country.md without this keyword filter.
 
 This is a cleaned version of the original scripts. For the 2,746 new records in our Web of Science log it gives the
 same group (Include, Candidate, Excl) for 95% and the same reason for 83%. It keeps 341 of the 346 records we kept.

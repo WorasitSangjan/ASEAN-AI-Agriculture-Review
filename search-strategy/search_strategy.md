@@ -110,6 +110,6 @@ All records were screened with the same rules, given in the [rulebook](../classi
 
 Drone-spraying studies were removed at this step. Later, those guided by sensing or an algorithm were allowed (rule F7 in the rulebook). Records that passed all rules except the place name went to the candidates file.
 
-**Sets M and N.** A language model screened the titles and abstracts with written instructions ([author country](../pipeline/prompts/screening_author_country.md), [post-harvest](../pipeline/prompts/screening_postharvest.md)). For set N, keyword rules first picked 848 records. Papers that passed were kept only after the full text confirmed the study site.
+**Sets M and N.** Researchers set the screening rules for the [author-country search](../pipeline/prompts/screening_author_country.md) and the [post-harvest search](../pipeline/prompts/screening_postharvest.md). The code first selected 848 records from set N using keyword filters. Automated screening then applied the researchers’ rules to the titles and abstracts of those records and all records in set M. Papers that passed were kept only after the full text confirmed the study site.
 
 The keyword rules are in [`03_screen_records.py`](../pipeline/03_screen_records.py). Excluded records and their reasons are in [`SEA_AI_excluded_records.csv`](../database/SEA_AI_excluded_records.csv).

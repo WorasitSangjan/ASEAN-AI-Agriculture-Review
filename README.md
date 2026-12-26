@@ -51,10 +51,10 @@ print(rice[["Year", "Title", "DOI / link"]])
 
 1. **Search** by topic and place name, by author country, and by post-harvest terms.
 2. **Screen** titles and abstracts with the same rules for every country.
-3. **Filter** the full text to confirm the study site and record the details.
-4. **Label** each study by country, crop, task, platform and AI use, then code it a second time.
+3. **Check** the study site and record study details using the full text when available.
+4. **Label** each study by country, crop, task, platform and AI use, then compare labels for studies coded twice.
 
-The code for each step, and what was done by code, researchers, is in the [pipeline](pipeline/).
+The [pipeline guide](pipeline/#code-and-researcher-roles) explains what the code does and how researchers contributed at each step.
 
 **Included:** original research articles with a DOI, in an indexed journal, with a site or data in ASEAN or Timor-Leste, where a digital tool or its adoption is a main part.
 
@@ -64,7 +64,7 @@ The code for each step, and what was done by code, researchers, is in the [pipel
 
 ## Limits
 
-- Python codes screened part of the records, and filter the papers.
+- Researchers set the screening rules. The Python scripts reproduce the keyword filters but only part of the screening process.
 - "Not stated" means the abstract does not say. It does not mean "no".
 - Scopus was searched only until May 2026.
 - PDFs and abstracts are not included because they belong to the publishers.

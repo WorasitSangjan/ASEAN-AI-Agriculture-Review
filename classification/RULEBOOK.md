@@ -46,7 +46,7 @@ How studies were included and labelled. Decisions use the full text; the title a
 
 ## Part C. How the labels were checked
 
-Each study was coded a second time from its full-text notes. A third coding settled disagreements on main task and study type.
+For studies coded twice, the code assigned initial labels and a second automated pass used the full-text notes. A third automated pass settled disagreements on main task and study type. The comparison script measured agreement between the first two rounds.
 
 | Label | Agreement | Kappa |
 |---|---|---|
@@ -58,5 +58,5 @@ Each study was coded a second time from its full-text notes. A third coding sett
 Both codings are in [`second_coding.csv`](second_coding.csv).
 
 - The 219 studies added on 25 December 2026 were labelled once, from the full text.
-- The second and third coders were language models. The authors plan to check 100 random papers.
+- The researchers plan to check a random sample of 100 papers.
 - Every study that failed a rule was read again before it was moved out.

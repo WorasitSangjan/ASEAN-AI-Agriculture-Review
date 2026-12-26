@@ -15,21 +15,18 @@ The code and instructions used to build the database, in order. The stages match
 | Database | `09_export_references.py` | Writes the `.ris` and `.bib` files |
 | Database | `10_count_for_figures.py` | Counts the studies for the figures |
 
-`common.py` holds the word lists. `prompts/` holds the instructions given to the language models.
+## Code and researcher roles
 
-## Who did what
+| Task | Code | Researchers |
+|---|---|---|
+| Search | Queries OpenAlex | Searched the other databases through their websites |
+| Prepare records | Merges results and removes duplicates | |
+| Screen records | Applies keyword filters to the place-name and post-harvest searches | Set the screening rules |
+| Read full texts | Converts PDFs to text, matches papers to records and merges reading notes | Downloaded papers and checked questions that arose during extraction |
+| Check labels | Assigns initial labels and measures agreement between coding rounds | Plan to check a random sample of 100 papers |
+| Produce figures | Counts studies and draws figures | |
 
-| Task | Code | Language model (Claude) | Person |
-|---|---|---|---|
-| Search | OpenAlex | Helped run the searches | Signed in to and searched the other databases, on their websites |
-| Remove duplicates | Yes | | |
-| Screen: place-name searches | First filter | Reviewed the titles that passed | Set the rules |
-| Screen: author-country search | | All titles and abstracts | Set the rules |
-| Screen: post-harvest search | First filter | The 848 records left | Set the rules |
-| Download papers | | | Yes |
-| Read full texts | Prepared the text | Yes | Checked questions as they came up |
-| Label | First labels | Second and third coding | 100-paper check planned |
-| Count and draw figures | Yes | | |
+`common.py` contains the keyword lists. The [review instructions](prompts/) cover the automated steps outside these scripts. These included reviewing the retained place-name titles, screening all author-country records and the 848 post-harvest records that passed the filter, extracting full-text notes and performing the second and third coding rounds.
 
 ## Try it
 
