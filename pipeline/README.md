@@ -43,7 +43,7 @@ The other steps need your own exports, abstracts or PDFs, which we cannot share.
 
 ## What can be repeated
 
-- **Exactly:** the agreement between codings (08) and the counts for Figures 2, 3, 5, 7c and S1 (10).
+- **Exactly:** the agreement between codings (08) and the counts for Figures 2, 3, 4, 6c and S1 (10).
 - **Closely:** the keyword screening (03). It gives the same result as our Web of Science log for 95% of new records.
 - **Not exactly:** the search, because databases change, and the decisions made by reading.
 

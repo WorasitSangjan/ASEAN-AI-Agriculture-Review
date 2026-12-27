@@ -3,7 +3,7 @@
     python 10_count_for_figures.py --out counts.csv
     python 10_count_for_figures.py --check          # compare with figures/data/figure_counts.csv
 
-Covers Figures 2, 3, 5, 7c and S1. Figures 6, 7a and 7b used extra labels taken from the full-text notes; their numbers are in
+Covers Figures 2, 3, 4, 6c and S1. Figures 6a, 6b and 7 used extra labels taken from the full-text notes; their numbers are in
 figures/data/figure_counts.csv.
 """
 import argparse
@@ -59,15 +59,15 @@ def count(d):
     for name, word in PLATFORMS.items():
         add("3", name, farm[farm["Platform / sensor"].map(lambda v: any(word in x for x in parts(v)))])
     models = Counter(m for v in ai["AI models / algorithms"] for m in {model(x) for x in parts(v)} if is_shown(m))
-    rows += [["5a", m, n, ""] for m, n in models.most_common(12)]
+    rows += [["4a", m, n, ""] for m, n in models.most_common(12)]
     for name, pattern in FAMILIES.items():
         uses = ai["AI models / algorithms"].str.contains(pattern, case=False)
         if name == "Deep learning":
             uses |= ai["Method"].str.contains("Deep learning")
         for y in range(2019, 2027):
-            add("5b", f"{name}, {y}", ai[uses & (year[ai.index] == y)], split=False)
+            add("4b", f"{name}, {y}", ai[uses & (year[ai.index] == y)], split=False)
     for c, n in Counter(x for v in post["Country"] for x in parts(v)).items():
-        rows.append(["7c", c, n, ""])
+        rows.append(["6c", c, n, ""])
     for figure, column in (("S1a", "Study type"), ("S1b", "Scale")):
         for k in farm[column].unique():
             add(figure, k, farm[farm[column] == k])
@@ -77,7 +77,7 @@ def count(d):
 def check(mine):
     ref = pd.read_csv(ROOT / "figures" / "data" / "figure_counts.csv", dtype=str).fillna("")
     ref = ref[ref["Figure"].isin(mine["Figure"].unique())]
-    item = [f"{g.split(': ')[1]}, {i}" if f == "5b" else i for f, g, i in zip(ref["Figure"], ref["Group"], ref["Item"])]
+    item = [f"{g.split(': ')[1]}, {i}" if f == "4b" else i for f, g, i in zip(ref["Figure"], ref["Group"], ref["Item"])]
     want = {(f, i): (n, a) for f, i, n, a in zip(ref["Figure"], item, ref["Studies"], ref["Using AI/ML"])}
     got = {(r[0], r[1]): (str(r[2]), str(r[3])) for r in mine.itertuples(index=False)}
     wrong = {k: (want.get(k), got.get(k)) for k in want.keys() | got.keys() if want.get(k) != got.get(k)}

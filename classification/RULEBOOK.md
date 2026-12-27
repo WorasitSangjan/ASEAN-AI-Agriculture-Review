@@ -57,6 +57,6 @@ For studies coded twice, the code assigned initial labels and a second automated
 
 Both codings are in [`second_coding.csv`](second_coding.csv).
 
-- The 219 studies added on 25 December 2026 were labelled once, from the full text.
+- The 223 studies added after the second coding were labelled once, from the full text.
 - The researchers plan to check a random sample of 100 papers.
 - Every study that failed a rule was read again before it was moved out.
